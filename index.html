@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhofar Mental Wellness Initiative</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <div class="overlay-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <h1>Dhofar<span>Wellness</span></h1>
+        </div>
+        <nav class="main-nav">
+            <div class="menu-icon" id="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#cultural">Cultural Wellness</a></li>
+                <li><a href="#stories">Success Stories</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="btn-primary">Contact Us</a></li>
+                <li class="mode-toggle-container">
+                    <div class="mode-toggle">
+                        <i class="fa-solid fa-sun"></i>
+                        <label class="switch">
+                            <input type="checkbox" id="mode-switch">
+                            <span class="slider round"></span>
+                        </label>
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                </li>
+                <li class="lang-switch">
+                    <button class="lang-btn" id="lang-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span>English</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <a href="#" class="lang-option active" data-lang="en">English</a>
+                        <a href="#" class="lang-option" data-lang="ar">العربية</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="title-reveal">Mental Health <span>in Oman</span></h1>
+            <p class="subtitle-reveal">Inspiring a Culture of Mental Wellness Across Oman</p>
+            <a href="#about" class="hero-btn btn-primary">Learn More</a>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-image" style="background-image: url('https://cdn.pixabay.com/photo/2018/01/26/11/58/oman-3108541_1280.jpg');"></div>
+            <div class="overlay-gradient"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="section-header">
+            <div class="section-title-container">
+                <h2 class="section-title">About Our Initiative</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <p class="section-subtitle">Breaking Barriers, Building Hope: Advancing Mental Health in Oman</p>
+        </div>
+        <div class="about-content">
+            <div class="about-image-container">
+                <div class="about-image-slideshow">
+                    <div class="about-image slide" style="background-image: url('https://cdn.pixabay.com/photo/2022/02/09/10/25/river-7003087_1280.jpg');"></div>
+                    <div class="about-image slide" style="background-image: url('mokpjlu4xv.png');"></div>
+                    <div class="about-image slide" style="background-image: url('sc9s9dh5gk.png');"></div>
+                    <div class="about-image slide" style="background-image: url('h8071b5hyl.png');"></div>
+                </div>
+                
+            </div>
+            <div class="about-text">
+                <p data-translate="about_para1">We are here to uplift and support you. We recognize the unique challenges you face and the toll they can take on your mental well-being. Discover a range of valuable resources, self-care strategies, educational materials, and scientific lectures — all thoughtfully tailored to your needs — to help you stay resilient while continuing to deliver exceptional care.</p>
+                <p>Founded by mental health professionals and community leaders, our initiative bridges traditional cultural practices with modern psychological approaches, creating a holistic approach to mental wellness that respects local customs while offering effective support.</p>
+                <ul class="about-features">
+                    <li>
+                        <div class="feature-icon"><i class="fas fa-hands-holding"></i></div>
+                        <div class="feature-text">
+                            <h3 data-translate="community_support">Community Support</h3>
+                            <p data-translate="community_support_desc">Building networks of care within neighborhoods</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="feature-icon"><i class="fas fa-user-doctor"></i></div>
+                        <div class="feature-text">
+                            <h3 data-translate="professional_care">Professional Care</h3>
+                            <p data-translate="professional_care_desc">Access to qualified mental health practitioners</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="feature-text">
+                            <h3 data-translate="education">Education</h3>
+                            <p data-translate="education_desc">Raising awareness through workshops and programs</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="resources-section">
+        <div class="section-header">
+            <div class="section-title-container">
+                <h2 class="section-title">Resources & Services</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <p class="section-subtitle">Explore our collection of mental health support tools and services</p>
+        </div>
+        <div class="resources-filter">
+            <button class="filter-btn active" data-filter="all">All Resources</button>
+            <button class="filter-btn" data-filter="clinical">Clinical Resources</button>
+            <button class="filter-btn" data-filter="education">Educational Resources</button>
+            <button class="filter-btn" data-filter="wellness">Wellness Resources</button>
+        </div>
+        <div class="resources-container">
+            <div class="resource-card" data-category="clinical">
+                <div class="resource-icon">
+                    <i class="fas fa-file-medical"></i>
+                </div>
+                <h3 data-translate="healthcare_guidelines">Healthcare Guidelines</h3>
+                <p data-translate="healthcare_guidelines_desc">Access official guidelines for mental health diagnostics and treatment protocols for practitioners.</p>
+                <a href="guidelines.html" class="card-btn" data-translate="access_guidelines">Access Guidelines</a>
+            </div>
+            <div class="resource-card" data-category="clinical">
+                <div class="resource-icon">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h3 data-translate="care_flowcharts">Care Flowcharts</h3>
+                <p data-translate="care_flowcharts_desc">Standardized care pathways and decision-making flowcharts for mental health conditions.</p>
+                <a href="flowcharts.html" class="card-btn" data-translate="view_flowcharts">View Flowcharts</a>
+            </div>
+            <div class="resource-card" data-category="education">
+                <div class="resource-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <h3 data-translate="training_materials">Training Materials</h3>
+                <p data-translate="training_materials_desc">Professional development resources for mental health workers and community supporters.</p>
+                <a href="training-materials.html" class="card-btn" data-translate="access_training">Access Training</a>
+            </div>
+            <div class="resource-card" data-category="education">
+                <div class="resource-icon">
+                    <i class="fas fa-book"></i>
+                </div>
+                <h3 data-translate="educational_materials">Educational Materials</h3>
+                <p data-translate="educational_materials_desc">Literature, guides, and fact sheets about mental health topics relevant to the Dhofar community.</p>
+                <a href="https://drive.google.com/file/d/1FG_zjDFGS-hcNKe6aambz4_14KBJfVJK/view?usp=sharing" target="_blank" rel="noopener" class="card-btn" data-translate="explore_resources">Explore Resources</a>
+            </div>
+            <div class="resource-card" data-category="clinical">
+                <div class="resource-icon">
+                    <i class="fas fa-clipboard-check"></i>
+                </div>
+                <h3 data-translate="assessment_tools">Assessment Tools</h3>
+                <p data-translate="assessment_tools_desc">Validated screening and assessment instruments adapted for the Omani cultural context.</p>
+                <a href="screening.html" class="card-btn" data-translate="view_tools">View Tools</a>
+            </div>
+            <div class="resource-card" data-category="wellness">
+                <div class="resource-icon">
+                    <i class="fas fa-spa"></i>
+                </div>
+                <h3 data-translate="meditation_relaxation">Meditation & Relaxation</h3>
+                <p data-translate="meditation_relaxation_desc">Guided meditation recordings, relaxation exercises, and stress management techniques.</p>
+                <a href="meditation.html" class="card-btn" data-translate="start_practice">Start Practice</a>
+            </div>
+            <div class="resource-card" data-category="clinical">
+                <div class="resource-icon">
+                    <i class="fas fa-hospital-user"></i>
+                </div>
+                <h3 data-translate="mental_health_services_card">Mental Health Services</h3>
+                <p data-translate="mental_health_services_desc">Directory of mental health professionals, facilities, and support services in Dhofar.</p>
+                <a href="https://drive.google.com/file/d/1Yoy7bQIxF5Di3GYjZ5pkevZxHhGMg1hl/view?usp=sharing" target="_blank" rel="noopener" class="card-btn" data-translate="find_services">Find Services</a>
+            </div>
+            <div class="resource-card" data-category="education">
+                <div class="resource-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3 data-translate="oman_research">Oman Mental Health Research</h3>
+                <p data-translate="oman_research_desc">Access to publications, ongoing research, and mental health data specific to Oman.</p>
+                <a href="news.html" class="card-btn" data-translate="explore_research">Explore Research</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="cultural" class="cultural-section">
+        <div class="cultural-bg" style="background-image: url('https://cdn.pixabay.com/photo/2021/02/17/14/18/mountains-6024364_1280.jpg');"></div>
+        <div class="cultural-content">
+            <div class="section-header light">
+                <div class="section-title-container">
+                    <h2 class="section-title" data-translate="cultural_wellness">Wellness Practices</h2>
+                    <div class="title-decoration"></div>
+                </div>
+                <p class="section-subtitle" data-translate="cultural_subtitle">Elevating Mental Health in Oman Through Professional Excellence and Modern Care</p>
+            </div>
+            <div class="practices-container">
+                <div class="practice-item">
+                    <span class="practice-number">01</span>
+                    <h3 data-translate="mindfulness_meditation">Mindfulness & Meditation</h3>
+                    <p data-translate="mindfulness_desc">Traditional meditation techniques adapted to address contemporary mental health challenges.</p>
+                </div>
+                <div class="practice-item">
+                    <span class="practice-number">02</span>
+                    <h3 data-translate="community_gatherings">Community Gatherings</h3>
+                    <p data-translate="community_gatherings_desc">Structured social engagement activities that foster connection and belonging.</p>
+                </div>
+                <div class="practice-item">
+                    <span class="practice-number">03</span>
+                    <h3 data-translate="nature_immersion">Nature Immersion</h3>
+                    <p data-translate="nature_immersion_desc">Therapeutic practices that utilize Dhofar's natural landscape for mental restoration.</p>
+                </div>
+                <div class="practice-item">
+                    <span class="practice-number">04</span>
+                    <h3 data-translate="creative_expression">Creative Expression</h3>
+                    <p data-translate="creative_expression_desc">Art therapy incorporating traditional Omani artistic elements and patterns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stories" class="stories-section">
+        <div class="section-header">
+            <div class="section-title-container">
+                <h2 class="section-title" data-translate="stories">Success Stories</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <p class="section-subtitle" data-translate="stories_subtitle">Inspiring journeys of growth and healing from our community</p>
+        </div>
+        <div class="testimonials-container">
+            <div class="testimonial">
+                <div class="quote-mark">"</div>
+                <p data-translate="testimonial_1">The cultural wellness program helped me reconnect with traditional practices while addressing my anxiety. The blend of old and new approaches created a comfortable path to healing.</p>
+                <div class="testimonial-author">
+                    <h4>Fatima</h4>
+                    <p data-translate="program_participant">Program Participant</p>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="quote-mark">"</div>
+                <p data-translate="testimonial_2">After struggling with isolation during the pandemic, the community support group became my lifeline. The facilitators understood our cultural context while offering effective coping strategies.</p>
+                <div class="testimonial-author">
+                    <h4>Ahmed</h4>
+                    <p data-translate="support_group_member">Support Group Member</p>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="quote-mark">"</div>
+                <p data-translate="testimonial_3">As a parent, I was worried about discussing mental health with my children. The family workshop gave me the vocabulary and confidence to have these important conversations in a culturally appropriate way.</p>
+                <div class="testimonial-author">
+                    <h4>Layla</h4>
+                    <p data-translate="workshop_participant">Workshop Participant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <div class="section-title-container">
+                <h2 class="section-title">Mental Health Services</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <p class="section-subtitle">Find mental health support services across Dhofar</p>
+        </div>
+        <div class="map-container">
+            <div class="map-info">
+                <h3>Find Support Near You</h3>
+                <p>These locations offer mental health services in the Dhofar region. Click on a location to learn more about available services, hours, and contact information.</p>
+                <ul class="service-list">
+                    <li>
+                        <i class="fas fa-hospital"></i>
+                        <span data-translate="hospitals_units">Hospitals with Mental Health Units</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-clinic-medical"></i>
+                        <span data-translate="community_clinics">Community Mental Health Clinics</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-users"></i>
+                        <span data-translate="support_locations">Support Group Locations</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-school"></i>
+                        <span data-translate="school_programs">School Counseling Programs</span>
+                    </li>
+                </ul>
+                <a href="https://www.google.com/maps/d/u/0/embed?mid=1frkJr2AGwxv7CSSsHj_g3TFSi0qYcoUw&ehbc=2E312F&ll=18.17031703795053%2C54.355599999999974&z=8" target="_blank" rel="noopener" class="btn-primary" data-translate="view_directory">View Detailed Directory</a>
+            </div>
+            <div class="map-visual">
+                <div class="map-image">
+                    <iframe id="map-frame" src="https://www.google.com/maps/d/embed?mid=1frkJr2AGwxv7CSSsHj_g3TFSi0qYcoUw&ehbc=2E312F" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    <div class="map-overlay" style="opacity: 1; background-color: rgba(0,0,0,0.6); cursor: pointer;">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p data-translate="interactive_map">Interactive Map of Salalah Mental Health Services</p>
+                        <button class="btn-primary map-btn" data-translate="view_full_map">View Full Map</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-content">
+            <div class="section-header">
+                <div class="section-title-container">
+                    <h2 class="section-title">Contact Us</h2>
+                    <div class="title-decoration"></div>
+                </div>
+                <p class="section-subtitle">Reach out for more information or support</p>
+            </div>
+            <div class="contact-flex">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3 data-translate="our_location">Our Location</h3>
+                            <p data-translate="location_text"><a href="https://maps.app.goo.gl/Nxb3UMQnz2cRVhFw8" target="_blank" rel="noopener">The Director General of Health Services of Dhofar Governorate, Salalah, Oman</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>Support Line: +968 XXXX XXXX</p>
+                            <p>Admin: +968 XXXX XXXX</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3 data-translate="email_us">Email Us</h3>
+                            <p id="copy-email" class="email-copy" style="cursor: pointer;"><span id="email-text">azzaalhinai.moh@gmail.com</span> <i class="fas fa-copy" style="margin-left: 5px;"></i></p>
+                            <p class="email-copy-success" style="display: none; color: green; font-size: 0.8em;"><i class="fas fa-check"></i> Email copied to clipboard!</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form glass-effect" action="mailto:azzaalhinai.moh@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name" data-translate="your_name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-translate="your_email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" data-translate="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this regarding?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-translate="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" data-translate="send_message">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Dhofar<span>Wellness</span></h2>
+                <p data-translate="footer_tagline">Promoting mental health awareness and support in Dhofar, Oman</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h3 data-translate="quick_links">Quick Links</h3>
+                    <ul>
+                        <li><a href="#about" data-translate="about_us">About Us</a></li>
+                        <li><a href="#resources" data-translate="resources">Resources</a></li>
+                        <li><a href="#cultural" data-translate="cultural_practices">Cultural Practices</a></li>
+                        <li><a href="#stories" data-translate="stories">Success Stories</a></li>
+                        <li><a href="#services" data-translate="services_map">Services Map</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="resources">Resources</h3>
+                    <ul>
+                        <li><a href="#" data-translate="crisis_helpline">Crisis Helpline</a></li>
+                        <li><a href="#" data-translate="mental_health_articles">Mental Health Articles</a></li>
+                        <li><a href="#" data-translate="wellness_programs">Wellness Programs</a></li>
+                        <li><a href="#" data-translate="support_groups">Support Groups</a></li>
+                        <li><a href="#" data-translate="training_opportunities">Training Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="connect">Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> <span data-translate="facebook">Facebook</span></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> <span data-translate="twitter">Twitter</span></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> <span data-translate="instagram">Instagram</span></a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> <span data-translate="youtube">YouTube</span></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i> <span data-translate="linkedin">LinkedIn</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-translate="copyright">&copy; 2025 Dhofar Mental Wellness Initiative. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="privacy-policy.html" data-translate="privacy_policy">Privacy Policy</a>
+                <a href="terms-of-service.html" data-translate="terms">Terms of Service</a>
+                <a href="#" data-translate="cookie_policy">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        // Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+            document.querySelector('.menu-icon').classList.toggle('active');
+        });
+
+        // Dark/Light Mode Toggle
+        const modeSwitch = document.getElementById('mode-switch');
+        modeSwitch.addEventListener('change', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+        
+        // Email Copy Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const copyEmailEl = document.getElementById('copy-email');
+            const emailSuccessEl = document.querySelector('.email-copy-success');
+            
+            if (copyEmailEl) {
+                copyEmailEl.addEventListener('click', function() {
+                    const emailText = document.getElementById('email-text').textContent;
+                    navigator.clipboard.writeText(emailText).then(function() {
+                        // Show success message
+                        emailSuccessEl.style.display = 'inline-block';
+                        setTimeout(() => {
+                            emailSuccessEl.style.display = 'none';
+                        }, 2000);
+                    }).catch(function(err) {
+                        console.error('Could not copy text: ', err);
+                    });
+                });
+            }
+        });
+        
+        // Image Slideshow
+        function setupSlideshow() {
+            const slideshowContainer = document.querySelector('.about-image-slideshow');
+            if (slideshowContainer) {
+                const slides = slideshowContainer.querySelectorAll('.about-image');
+                let currentSlideIndex = 0;
+                
+                // Function to show the current slide
+                function showSlide(index) {
+                    // Hide all slides
+                    slides.forEach(slide => {
+                        slide.classList.remove('active');
+                    });
+                    
+                    // Show the current slide
+                    slides[index].classList.add('active');
+                }
+                
+                // Show the first slide
+                showSlide(currentSlideIndex);
+                
+                // Function to advance to the next slide
+                function nextSlide() {
+                    currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+                    showSlide(currentSlideIndex);
+                }
+                
+                // Change slide every 5 seconds
+                setInterval(nextSlide, 5000);
+            }
+        }
+        
+        // Run slideshow when the page loads
+        document.addEventListener('DOMContentLoaded', setupSlideshow);
+
+        // Language Translation Data
+        const translations = {
+            en: {
+                // Navigation
+                "about": "About",
+                "resources": "Resources",
+                "cultural": "Cultural Wellness",
+                "stories": "Success Stories",
+                "stories_subtitle": "Inspiring journeys of growth and healing from our community",
+                "services": "Services",
+                "contact_us": "Contact Us",
+                
+                // Hero section
+                "mental_health": "Mental Health",
+                "matters": "in Oman",
+                "hero_subtitle": "Inspiring a Culture of Mental Wellness Across Oman",
+                "learn_more": "Learn More",
+                
+                // About section
+                "about_our_initiative": "About Our Initiative",
+                "about_subtitle": "Breaking Barriers, Building Hope: Advancing Mental Health in Oman",
+                "about_para1": "We are here to uplift and support you. We recognize the unique challenges you face and the toll they can take on your mental well-being. Discover a range of valuable resources, self-care strategies, educational materials, and scientific lectures — all thoughtfully tailored to your needs — to help you stay resilient while continuing to deliver exceptional care.",
+                "about_para2": "Founded by mental health professionals and community leaders, our initiative bridges traditional cultural practices with modern psychological approaches, creating a holistic approach to mental wellness that respects local customs while offering effective support.",
+                "community_support": "Community Support",
+                "community_support_desc": "Building networks of care within neighborhoods",
+                "professional_care": "Professional Care",
+                "professional_care_desc": "Access to qualified mental health practitioners",
+                "education": "Education",
+                "education_desc": "Raising awareness through workshops and programs",
+                
+                // Resources section
+                "resources_services": "Resources & Services",
+                "resources_subtitle": "Explore our collection of mental health support tools and services",
+                "all_resources": "All Resources",
+                "clinical_resources": "Clinical Resources",
+                "educational_resources": "Educational Resources",
+                "wellness_resources": "Wellness Resources",
+                
+                // Resource cards
+                "healthcare_guidelines": "Healthcare Guidelines",
+                "healthcare_guidelines_desc": "Access official guidelines for mental health diagnostics and treatment protocols for practitioners.",
+                "access_guidelines": "Access Guidelines",
+                "care_flowcharts": "Care Flowcharts",
+                "care_flowcharts_desc": "Standardized care pathways and decision-making flowcharts for mental health conditions.",
+                "view_flowcharts": "View Flowcharts",
+                "training_materials": "Training Materials",
+                "training_materials_desc": "Professional development resources for mental health workers and community supporters.",
+                "access_training": "Access Training",
+                "educational_materials": "Educational Materials",
+                "educational_materials_desc": "Literature, guides, and fact sheets about mental health topics relevant to the Dhofar community.",
+                "explore_resources": "Explore Resources",
+                "assessment_tools": "Assessment Tools",
+                "assessment_tools_desc": "Validated screening and assessment instruments adapted for the Omani cultural context.",
+                "view_tools": "View Tools",
+                "meditation_relaxation": "Meditation & Relaxation",
+                "meditation_relaxation_desc": "Guided meditation recordings, relaxation exercises, and stress management techniques.",
+                "start_practice": "Start Practice",
+                "mental_health_services_card": "Mental Health Services",
+                "mental_health_services_desc": "Directory of mental health professionals, facilities, and support services in Dhofar.",
+                "find_services": "Find Services",
+                "oman_research": "Oman Mental Health Research",
+                "oman_research_desc": "Access to publications, ongoing research, and mental health data specific to Oman.",
+                "explore_research": "Explore Research",
+                
+                // Cultural section
+                "cultural_wellness": "Wellness Practices",
+                "cultural_subtitle": "Elevating Mental Health in Oman Through Professional Excellence and Modern Care",
+                
+                // Cultural practices
+                "mindfulness_meditation": "Mindfulness & Meditation",
+                "mindfulness_desc": "Traditional meditation techniques adapted to address contemporary mental health challenges.",
+                "community_gatherings": "Community Gatherings",
+                "community_gatherings_desc": "Structured social engagement activities that foster connection and belonging.",
+                "nature_immersion": "Nature Immersion",
+                "nature_immersion_desc": "Therapeutic practices that utilize Dhofar's natural landscape for mental restoration.",
+                "creative_expression": "Creative Expression",
+                "creative_expression_desc": "Art therapy incorporating traditional Omani artistic elements and patterns.",
+                
+                // Testimonials
+                "testimonial_1": "The cultural wellness program helped me reconnect with traditional practices while addressing my anxiety. The blend of old and new approaches created a comfortable path to healing.",
+                "program_participant": "Program Participant",
+                "testimonial_2": "After struggling with isolation during the pandemic, the community support group became my lifeline. The facilitators understood our cultural context while offering effective coping strategies.",
+                "support_group_member": "Support Group Member",
+                "testimonial_3": "As a parent, I was worried about discussing mental health with my children. The family workshop gave me the vocabulary and confidence to have these important conversations in a culturally appropriate way.",
+                "workshop_participant": "Workshop Participant",
+                
+                // Map section
+                "mental_health_services": "Mental Health Services",
+                "map_subtitle": "Find mental health support services across Dhofar",
+                "find_support": "Find Support Near You",
+                "map_desc": "These locations offer mental health services in the Dhofar region. Click on a location to learn more about available services, hours, and contact information.",
+                "view_directory": "View Detailed Directory",
+                "interactive_map": "Interactive Map of Salalah Mental Health Services",
+                "view_full_map": "View Full Map",
+                "hospitals_units": "Hospitals with Mental Health Units",
+                "community_clinics": "Community Mental Health Clinics",
+                "support_locations": "Support Group Locations",
+                "school_programs": "School Counseling Programs",
+                
+                // Contact form
+                "your_name": "Your Name",
+                "your_email": "Your Email",
+                "subject": "Subject",
+                "message": "Message",
+                "send_message": "Send Message",
+                
+                // Contact section
+                "contact_us_title": "Contact Us",
+                "contact_subtitle": "Reach out for more information or support",
+                "our_location": "Our Location",
+                "location_text": "The Director General of Health Services of Dhofar Governorate, Salalah, Oman",
+                "call_us": "Call Us",
+                "email_us": "Email Us"
+            },
+            ar: {
+                // Navigation
+                "about": "حول المبادرة",
+                "resources": "الموارد",
+                "cultural": "الممارسات الثقافية",
+                "stories": "قصص النجاح",
+                "stories_subtitle": "قصص ملهمة للنمو والشفاء من مجتمعنا",
+                "services": "الخدمات",
+                "contact_us": "اتصل بنا",
+                
+                // Hero section
+                "mental_health": "الصحة النفسية",
+                "matters": "في عمان",
+                "hero_subtitle": "إلهام ثقافة العافية النفسية في جميع أنحاء عمان",
+                "learn_more": "معرفة المزيد",
+                
+                // About section
+                "about_our_initiative": "حول مبادرتنا",
+                "about_subtitle": "كسر الحواجز، بناء الأمل: النهوض بالصحة النفسية في عمان",
+                "about_para1": "نحن هنا لدعمك ومساندتك. نحن ندرك التحديات الفريدة التي تواجهها والتأثير الذي يمكن أن تحدثه على صحتك النفسية. اكتشف مجموعة من الموارد القيمة، واستراتيجيات الرعاية الذاتية، والمواد التعليمية، والمحاضرات العلمية - كلها مصممة خصيصًا لتلبية احتياجاتك - لمساعدتك على البقاء مرنًا مع الاستمرار في تقديم رعاية استثنائية.",
+                "about_para2": "تأسست المبادرة من قبل متخصصين في الصحة النفسية وقادة المجتمع، وتجسر مبادرتنا بين الممارسات الثقافية التقليدية والنهج النفسية الحديثة، مما يخلق نهجًا شموليًا للصحة النفسية يحترم العادات المحلية مع تقديم دعم فعال.",
+                "community_support": "دعم المجتمع",
+                "community_support_desc": "بناء شبكات الرعاية داخل الأحياء",
+                "professional_care": "الرعاية المهنية",
+                "professional_care_desc": "الوصول إلى متخصصي الصحة النفسية المؤهلين",
+                "education": "التعليم",
+                "education_desc": "زيادة الوعي من خلال ورش العمل والبرامج",
+                
+                // Resources section
+                "resources_services": "الموارد والخدمات",
+                "resources_subtitle": "استكشف مجموعتنا من أدوات وخدمات دعم الصحة النفسية",
+                "all_resources": "جميع الموارد",
+                "clinical_resources": "الموارد السريرية",
+                "educational_resources": "الموارد التعليمية",
+                "wellness_resources": "موارد العافية",
+                
+                // Resource cards
+                "healthcare_guidelines": "إرشادات الرعاية الصحية",
+                "healthcare_guidelines_desc": "الوصول إلى المبادئ التوجيهية الرسمية لتشخيص وعلاج الصحة النفسية للممارسين.",
+                "access_guidelines": "الوصول إلى الإرشادات",
+                "care_flowcharts": "مخططات الرعاية",
+                "care_flowcharts_desc": "مسارات الرعاية الموحدة ومخططات اتخاذ القرار لحالات الصحة النفسية.",
+                "view_flowcharts": "عرض المخططات",
+                "training_materials": "مواد التدريب",
+                "training_materials_desc": "موارد التطوير المهني للعاملين في مجال الصحة النفسية وداعمي المجتمع.",
+                "access_training": "الوصول إلى التدريب",
+                "educational_materials": "المواد التعليمية",
+                "educational_materials_desc": "الكتب والأدلة وصحائف الوقائع حول مواضيع الصحة النفسية ذات الصلة بمجتمع ظفار.",
+                "explore_resources": "استكشاف الموارد",
+                "assessment_tools": "أدوات التقييم",
+                "assessment_tools_desc": "أدوات الفحص والتقييم المعتمدة والمكيفة للسياق الثقافي العماني.",
+                "view_tools": "عرض الأدوات",
+                "meditation_relaxation": "التأمل والاسترخاء",
+                "meditation_relaxation_desc": "تسجيلات التأمل الموجهة وتمارين الاسترخاء وتقنيات إدارة التوتر.",
+                "start_practice": "ابدأ الممارسة",
+                "mental_health_services_card": "خدمات الصحة النفسية",
+                "mental_health_services_desc": "دليل المتخصصين والمرافق وخدمات الدعم للصحة النفسية في ظفار.",
+                "find_services": "البحث عن الخدمات",
+                "oman_research": "أبحاث الصحة النفسية في عمان",
+                "oman_research_desc": "الوصول إلى المنشورات والبحوث الجارية وبيانات الصحة النفسية الخاصة بعمان.",
+                "explore_research": "استكشاف الأبحاث",
+                
+                // Cultural section
+                "cultural_wellness": "ممارسات العافية",
+                "cultural_subtitle": "الارتقاء بالصحة النفسية في عمان من خلال التميز المهني والرعاية الحديثة",
+                
+                // Footer translations
+                "footer_tagline": "تعزيز الوعي بالصحة النفسية والدعم في ظفار، عمان",
+                "quick_links": "روابط سريعة",
+                "about_us": "من نحن",
+                "cultural_practices": "الممارسات الثقافية",
+                "services_map": "خريطة الخدمات",
+                "crisis_helpline": "خط المساعدة للأزمات",
+                "mental_health_articles": "مقالات الصحة النفسية",
+                "wellness_programs": "برامج العافية",
+                "support_groups": "مجموعات الدعم",
+                "training_opportunities": "فرص التدريب",
+                "connect": "تواصل معنا",
+                "facebook": "فيسبوك",
+                "twitter": "تويتر",
+                "instagram": "انستغرام",
+                "youtube": "يوتيوب",
+                "linkedin": "لينكد إن",
+                "copyright": "© 2025 مبادرة ظفار للصحة النفسية. جميع الحقوق محفوظة.",
+                "privacy_policy": "سياسة الخصوصية",
+                "terms": "شروط الخدمة",
+                "cookie_policy": "سياسة ملفات تعريف الارتباط",
+                
+                // Cultural practices
+                "mindfulness_meditation": "اليقظة الذهنية والتأمل",
+                "mindfulness_desc": "تقنيات التأمل التقليدية المكيفة لمعالجة تحديات الصحة النفسية المعاصرة.",
+                "community_gatherings": "التجمعات المجتمعية",
+                "community_gatherings_desc": "أنشطة المشاركة الاجتماعية المنظمة التي تعزز الاتصال والانتماء.",
+                "nature_immersion": "الاندماج مع الطبيعة",
+                "nature_immersion_desc": "ممارسات علاجية تستفيد من المناظر الطبيعية في ظفار للاستعادة النفسية.",
+                "creative_expression": "التعبير الإبداعي",
+                "creative_expression_desc": "العلاج بالفن الذي يدمج العناصر والأنماط الفنية العمانية التقليدية.",
+                
+                // Testimonials
+                "testimonial_1": "ساعدني برنامج العافية الثقافية على إعادة الاتصال بالممارسات التقليدية أثناء معالجة القلق. مزيج من النهج القديم والجديد أنشأ مسارًا مريحًا للشفاء.",
+                "program_participant": "مشارك في البرنامج",
+                "testimonial_2": "بعد المعاناة من العزلة أثناء الوباء، أصبحت مجموعة الدعم المجتمعي شريان حياة لي. فهم الميسرون سياقنا الثقافي مع تقديم استراتيجيات فعالة للتأقلم.",
+                "support_group_member": "عضو في مجموعة الدعم",
+                "testimonial_3": "كوالد، كنت قلقًا بشأن مناقشة الصحة النفسية مع أطفالي. منحتني ورشة العمل العائلية المفردات والثقة لإجراء هذه المحادثات المهمة بطريقة مناسبة ثقافيًا.",
+                "workshop_participant": "مشارك في ورشة العمل",
+                
+                // Map section
+                "mental_health_services": "خدمات الصحة النفسية",
+                "map_subtitle": "ابحث عن خدمات دعم الصحة النفسية في جميع أنحاء ظفار",
+                "find_support": "ابحث عن الدعم بالقرب منك",
+                "map_desc": "توفر هذه المواقع خدمات الصحة النفسية في منطقة ظفار. انقر على موقع لمعرفة المزيد عن الخدمات المتاحة، والساعات، ومعلومات الاتصال.",
+                "view_directory": "عرض الدليل التفصيلي",
+                "interactive_map": "خريطة تفاعلية لخدمات الصحة النفسية في صلالة",
+                "view_full_map": "عرض الخريطة الكاملة",
+                "hospitals_units": "المستشفيات ذات وحدات الصحة النفسية",
+                "community_clinics": "عيادات الصحة النفسية المجتمعية",
+                "support_locations": "مواقع مجموعات الدعم",
+                "school_programs": "برامج الإرشاد المدرسي",
+                
+                // Contact form
+                "your_name": "الاسم",
+                "your_email": "البريد الإلكتروني",
+                "subject": "الموضوع",
+                "message": "الرسالة",
+                "send_message": "إرسال الرسالة",
+                
+                // Contact section
+                "contact_us_title": "اتصل بنا",
+                "contact_subtitle": "تواصل معنا للحصول على مزيد من المعلومات أو الدعم",
+                "our_location": "موقعنا",
+                "location_text": "المديرية العامة للخدمات الصحية بمحافظة ظفار، صلالة، عمان",
+                "call_us": "اتصل بنا",
+                "email_us": "راسلنا عبر البريد الإلكتروني"
+            }
+        };
+
+        // Function to change language
+        function changeLanguage(language) {
+            document.documentElement.setAttribute('lang', language);
+            document.body.setAttribute('data-language', language);
+            
+            // Get all elements with data-translate attribute
+            const elements = document.querySelectorAll('[data-translate]');
+            
+            // Change direction for Arabic
+            if (language === 'ar') {
+                document.body.setAttribute('dir', 'rtl');
+                document.body.classList.add('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'العربية';
+            } else {
+                document.body.setAttribute('dir', 'ltr');
+                document.body.classList.remove('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'English';
+            }
+            
+            // Update translate attributes
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[language][key]) {
+                    element.textContent = translations[language][key];
+                }
+            });
+            
+            // Update other elements that don't have data-translate
+            const heroTitle = document.querySelector('.title-reveal');
+            if (heroTitle) {
+                heroTitle.innerHTML = translations[language]["mental_health"] + ' <span>' + translations[language]["matters"] + '</span>';
+            }
+            
+            // Store the selected language in localStorage
+            localStorage.setItem('selectedLanguage', language);
+        }
+
+        // Apply translations on page load (add data-translate attributes)
+        function initializeTranslations() {
+            // Navigation links
+            document.querySelectorAll('.nav-links li a').forEach((link, index) => {
+                if (index === 0) link.setAttribute('data-translate', 'about');
+                if (index === 1) link.setAttribute('data-translate', 'resources');
+                if (index === 2) link.setAttribute('data-translate', 'cultural');
+                if (index === 3) link.setAttribute('data-translate', 'stories');
+                if (index === 4) link.setAttribute('data-translate', 'services');
+                if (index === 5) link.setAttribute('data-translate', 'contact_us');
+            });
+            
+            // Hero section
+            document.querySelector('.hero-content p').setAttribute('data-translate', 'hero_subtitle');
+            document.querySelector('.hero-btn').setAttribute('data-translate', 'learn_more');
+            
+            // About section
+            document.querySelector('#about .section-title').setAttribute('data-translate', 'about_our_initiative');
+            document.querySelector('#about .section-subtitle').setAttribute('data-translate', 'about_subtitle');
+            
+            // Add more elements as needed
+            const aboutParas = document.querySelectorAll('.about-text p');
+            if (aboutParas.length >= 2) {
+                aboutParas[0].setAttribute('data-translate', 'about_para1');
+                aboutParas[1].setAttribute('data-translate', 'about_para2');
+            }
+            
+            // Make sure all selected elements have data-translate attributes
+            document.querySelectorAll('.service-list li span').forEach(item => {
+                if (item.textContent === "Hospitals with Mental Health Units") {
+                    item.setAttribute('data-translate', 'hospitals_units');
+                } else if (item.textContent === "Community Mental Health Clinics") {
+                    item.setAttribute('data-translate', 'community_clinics');
+                } else if (item.textContent === "Support Group Locations") {
+                    item.setAttribute('data-translate', 'support_locations');
+                } else if (item.textContent === "School Counseling Programs") {
+                    item.setAttribute('data-translate', 'school_programs');
+                }
+            });
+            
+            // Resources section
+            document.querySelector('#resources .section-title').setAttribute('data-translate', 'resources_services');
+            document.querySelector('#resources .section-subtitle').setAttribute('data-translate', 'resources_subtitle');
+            
+            // Filter buttons
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            filterButtons.forEach((btn) => {
+                const filter = btn.getAttribute('data-filter');
+                if (filter === 'all') btn.setAttribute('data-translate', 'all_resources');
+                if (filter === 'clinical') btn.setAttribute('data-translate', 'clinical_resources');
+                if (filter === 'education') btn.setAttribute('data-translate', 'educational_resources');
+                if (filter === 'wellness') btn.setAttribute('data-translate', 'wellness_resources');
+            });
+            
+            // Services section
+            document.querySelector('#services .section-title').setAttribute('data-translate', 'mental_health_services');
+            document.querySelector('#services .section-subtitle').setAttribute('data-translate', 'map_subtitle');
+            document.querySelector('.map-info h3').setAttribute('data-translate', 'find_support');
+            document.querySelector('.map-info p').setAttribute('data-translate', 'map_desc');
+            document.querySelector('.map-info .btn-primary').setAttribute('data-translate', 'view_directory');
+            document.querySelector('.map-overlay p').setAttribute('data-translate', 'interactive_map');
+            document.querySelector('.map-btn').setAttribute('data-translate', 'view_full_map');
+            
+            // Contact section
+            document.querySelector('#contact .section-title').setAttribute('data-translate', 'contact_us_title');
+            document.querySelector('#contact .section-subtitle').setAttribute('data-translate', 'contact_subtitle');
+            document.querySelector('.info-item:nth-child(1) h3').setAttribute('data-translate', 'our_location');
+            document.querySelector('.info-item:nth-child(1) p').setAttribute('data-translate', 'location_text');
+            document.querySelector('.info-item:nth-child(2) h3').setAttribute('data-translate', 'call_us');
+            document.querySelector('.info-item:nth-child(3) h3').setAttribute('data-translate', 'email_us');
+        }
+        
+        // Language Switcher
+        const langToggle = document.getElementById('lang-toggle');
+        const langSwitch = document.querySelector('.lang-switch');
+        
+        langToggle.addEventListener('click', function(e) {
+            e.stopPropagation();
+            langSwitch.classList.toggle('active');
+        });
+        
+        // Initialize translations when the DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeTranslations();
+            
+            // Check if there's a saved language preference
+            const savedLanguage = localStorage.getItem('selectedLanguage');
+            if (savedLanguage) {
+                // Update active class on language options
+                document.querySelectorAll('.lang-option').forEach(opt => {
+                    if (opt.getAttribute('data-lang') === savedLanguage) {
+                        opt.classList.add('active');
+                        document.querySelector('#lang-toggle span').textContent = 
+                            savedLanguage === 'en' ? 'English' : 'العربية';
+                    } else {
+                        opt.classList.remove('active');
+                    }
+                });
+                
+                // Apply the saved language
+                changeLanguage(savedLanguage);
+            }
+        });
+        
+        const langOptions = document.querySelectorAll('.lang-option');
+        langOptions.forEach(option => {
+            option.addEventListener('click', function(e) {
+                e.preventDefault();
+                const language = this.getAttribute('data-lang');
+                
+                // Remove active class from all options
+                langOptions.forEach(opt => opt.classList.remove('active'));
+                
+                // Add active class to selected option
+                this.classList.add('active');
+                
+                // Update button text
+                document.querySelector('#lang-toggle span').textContent = 
+                    language === 'en' ? 'English' : 'العربية';
+                
+                // Close dropdown
+                langSwitch.classList.remove('active');
+                
+                // Apply language change
+                changeLanguage(language);
+            });
+        });
+        
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!langSwitch.contains(e.target)) {
+                langSwitch.classList.remove('active');
+            }
+        });
+        
+        // Resource Filtering
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const resourceCards = document.querySelectorAll('.resource-card');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                const filter = this.getAttribute('data-filter');
+                
+                // Show/hide resources based on filter
+                resourceCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, 10);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+        
+        // Map Interaction
+        const mapBtn = document.querySelector('.map-btn');
+        const mapOverlay = document.querySelector('.map-overlay');
+        const mapFrame = document.getElementById('map-frame');
+        
+        if (mapBtn) {
+            mapBtn.addEventListener('click', function() {
+                mapOverlay.style.opacity = '0';
+                // If in an iframe, open in new window for larger view
+                if (mapFrame) {
+                    window.open(mapFrame.src, '_blank');
+                }
+            });
+        }
+
+        // Scroll Reveal Animations
+        ScrollReveal().reveal('.title-reveal', { 
+            delay: 200,
+            distance: '50px',
+            origin: 'bottom',
+            duration: 1000
+        });
+        
+        ScrollReveal().reveal('.subtitle-reveal', { 
+            delay: 400,
+            distance: '30px',
+            origin: 'bottom',
+            duration: 1000
+        });
+        
+        ScrollReveal().reveal('.section-title', { 
+            delay: 200,
+            distance: '20px',
+            origin: 'left',
+            duration: 800
+        });
+        
+        ScrollReveal().reveal('.section-subtitle', { 
+            delay: 300,
+            distance: '20px',
+            origin: 'right',
+            duration: 800
+        });
+        
+        ScrollReveal().reveal('.resource-card, .practice-item, .testimonial', { 
+            delay: 200,
+            interval: 200,
+            distance: '30px',
+            origin: 'bottom',
+            duration: 800
+        });
+        
+        // Parallax Effect for Cultural Section
+        window.addEventListener('scroll', function() {
+            const culturalBg = document.querySelector('.cultural-bg');
+            if(culturalBg) {
+                let scrollPosition = window.pageYOffset;
+                culturalBg.style.transform = 'translateY(' + scrollPosition * 0.05 + 'px)';
+            }
+        });
+    </script>
+</body>
+</html>

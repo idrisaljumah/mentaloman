@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Guidelines - Dhofar Mental Wellness Initiative</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/guidelines.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <div class="overlay-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <h1>Dhofar<span>Wellness</span></h1>
+        </div>
+        <nav class="main-nav">
+            <div class="menu-icon" id="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#resources">Resources</a></li>
+                <li><a href="index.html#cultural">Cultural Wellness</a></li>
+                <li><a href="index.html#stories">Success Stories</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#contact" class="btn-primary">Contact Us</a></li>
+                <li class="mode-toggle-container">
+                    <div class="mode-toggle">
+                        <i class="fa-solid fa-sun"></i>
+                        <label class="switch">
+                            <input type="checkbox" id="mode-switch">
+                            <span class="slider round"></span>
+                        </label>
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                </li>
+                <li class="lang-switch">
+                    <button class="lang-btn" id="lang-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span>English</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <a href="#" class="lang-option active" data-lang="en">English</a>
+                        <a href="#" class="lang-option" data-lang="ar">العربية</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="subpage-header">
+        <div class="container">
+            <h1 class="subpage-title" data-translate="healthcare_guidelines">Healthcare Guidelines</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> 
+                <a href="index.html#resources">Resources</a> <i class="fas fa-chevron-right"></i>
+                <span data-translate="healthcare_guidelines">Healthcare Guidelines</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="guidelines-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <aside class="sidebar">
+                    <div class="sidebar-widget">
+                        <h3 data-translate="guidelines_categories">Guidelines Categories</h3>
+                        <ul class="category-list">
+                            <li class="active"><a href="#general" data-translate="general_guidelines">General Guidelines</a></li>
+                            <li><a href="#diagnostic" data-translate="diagnostic_protocols">Diagnostic Protocols</a></li>
+                            <li><a href="https://drive.google.com/file/d/1cRkUlEvMP1i65M1AbVPB1qGHNnIi7HoJ/view?usp=sharing" data-translate="treatment_approaches" target="_blank" rel="noopener">Treatment Approaches</a></li>
+                            <li><a href="https://drive.google.com/file/d/1HyGzNke408sXkKrh53JZ4xeWUb0WkSJ3" data-translate="emergency_procedures" target="_blank" rel="noopener">Emergency Procedures</a></li>
+                            
+                        </ul>
+                    </div>
+                    <div class="sidebar-widget">
+                        <h3 data-translate="resources_download">Resources Download</h3>
+                        <ul class="download-list">
+                            <li>
+                                <i class="fas fa-file-pdf"></i>
+                                <a href="https://drive.google.com/file/d/1cRkUlEvMP1i65M1AbVPB1qGHNnIi7HoJ" target="_blank" rel="noopener" data-translate="complete_guidelines">Guideline for Management of Mental Disorders in Primary Health Care 2020</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-file-powerpoint"></i>
+                                <a href="https://drive.google.com/file/d/12xrXO9rFpLMXKvX7ZRHIPaxy2CXpV6gg/view?usp=sharing" target="_blank" rel="noopener" data-translate="presentation_materials">STANDING OPERATING PROCEDURES (SOP) and Checklist for Mental Health Services 2021</a>
+                            </li>
+                            <li>
+                                <i class="fas fa-file-alt"></i>
+                                <a href="https://drive.google.com/file/d/1f45YGuHpulPv4yrtKmz51LEB8_uFuS23/view?usp=sharing" target="_blank" rel="noopener" data-translate="quick_reference">NPO in Mental Health</a>
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+                <main class="main-content">
+                    <div class="section-intro">
+                        <div class="intro-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div>
+                            <h2 data-translate="guidelines_intro_title">Mental Health Care Guidelines for Practitioners</h2>
+                            <p data-translate="guidelines_intro_text">These official guidelines are designed to provide comprehensive support for mental health practitioners in the Dhofar region. Developed by leading experts and aligned with international standards, these guidelines are culturally adapted for the Omani context.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="guidelines-section" id="general">
+                        <h3 data-translate="general_guidelines">General Guidelines</h3>
+                        <div class="guideline-card">
+                            <div class="guideline-icon"><i class="fas fa-users"></i></div>
+                            <div class="guideline-content">
+                                <h4 data-translate="patient_centered_care">Patient-Centered Care</h4>
+                                <p data-translate="patient_centered_text">Practitioners should prioritize patient-centered approaches that respect individual needs, preferences, and cultural backgrounds. All interventions should be designed with the patient's active participation in the care process.</p>
+                                <ul class="guideline-list">
+                                    <li data-translate="patient_centered_1">Involve patients in treatment planning and decision-making</li>
+                                    <li data-translate="patient_centered_2">Respect patients' autonomy and preferences</li>
+                                    <li data-translate="patient_centered_3">Consider family dynamics within cultural context</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="guideline-card">
+                            <div class="guideline-icon"><i class="fas fa-clipboard-check"></i></div>
+                            <div class="guideline-content">
+                                <h4 data-translate="confidentiality">Confidentiality and Privacy</h4>
+                                <p data-translate="confidentiality_text">Maintaining patient confidentiality is essential to building trust and ensuring ethical practice. Practitioners must adhere to strict privacy guidelines while balancing cultural expectations and safety concerns.</p>
+                                <ul class="guideline-list">
+                                    <li data-translate="confidentiality_1">Secure storage of patient information</li>
+                                    <li data-translate="confidentiality_2">Clear communication about confidentiality limits</li>
+                                    <li data-translate="confidentiality_3">Culturally sensitive approach to family involvement</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="guidelines-section" id="diagnostic">
+                        <h3 data-translate="diagnostic_protocols">Diagnostic Protocols</h3>
+                        <p data-translate="diagnostic_intro">Accurate diagnosis forms the foundation of effective mental health care. These protocols provide culturally-adapted screening and assessment approaches.</p>
+                        <div class="protocol-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th data-translate="condition">Condition</th>
+                                        <th data-translate="recommended_tools">Recommended Tools</th>
+                                        <th data-translate="cultural_adaptations">Cultural Adaptations</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td data-translate="depression">Depression</td>
+                                        <td>
+                                            <ul>
+                                                <li>PHQ-9 (Omani version)</li>
+                                                <li>Beck Depression Inventory</li>
+                                            </ul>
+                                        </td>
+                                        <td data-translate="depression_adaptations">Consider somatic expressions of distress common in Omani culture</td>
+                                    </tr>
+                                    <tr>
+                                        <td data-translate="anxiety">Anxiety Disorders</td>
+                                        <td>
+                                            <ul>
+                                                <li>GAD-7 (Omani version)</li>
+                                                <li>Hamilton Anxiety Rating Scale</li>
+                                            </ul>
+                                        </td>
+                                        <td data-translate="anxiety_adaptations">Address religious and cultural expressions of anxiety</td>
+                                    </tr>
+                                    <tr>
+                                        <td data-translate="trauma">Trauma-Related Disorders</td>
+                                        <td>
+                                            <ul>
+                                                <li>PCL-5 (Adapted)</li>
+                                                <li>Trauma Symptom Inventory</li>
+                                            </ul>
+                                        </td>
+                                        <td data-translate="trauma_adaptations">Consider collective trauma experiences and community resilience factors</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <div class="guidelines-call-to-action">
+                        <h3 data-translate="implementation_support">Implementation Support</h3>
+                        <p data-translate="implementation_text">Need assistance implementing these guidelines? Our team offers training, consultation, and ongoing support for mental health practitioners in the Dhofar region.</p>
+                        <div class="cta-buttons">
+                            <a href="index.html#contact" class="btn-primary" data-translate="request_training">Request Training</a>
+                            <a href="index.html#contact" class="btn-secondary" data-translate="schedule_consultation">Schedule Consultation</a>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Dhofar<span>Wellness</span></h2>
+                <p data-translate="footer_tagline">Promoting mental health awareness and support in Dhofar, Oman</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h3 data-translate="quick_links">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#about" data-translate="about_us">About Us</a></li>
+                        <li><a href="index.html#resources" data-translate="resources">Resources</a></li>
+                        <li><a href="index.html#cultural" data-translate="cultural_practices">Cultural Practices</a></li>
+                        <li><a href="index.html#stories" data-translate="stories">Success Stories</a></li>
+                        <li><a href="index.html#services" data-translate="services_map">Services Map</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="resources">Resources</h3>
+                    <ul>
+                        <li><a href="#" data-translate="crisis_helpline">Crisis Helpline</a></li>
+                        <li><a href="#" data-translate="mental_health_articles">Mental Health Articles</a></li>
+                        <li><a href="#" data-translate="wellness_programs">Wellness Programs</a></li>
+                        <li><a href="#" data-translate="support_groups">Support Groups</a></li>
+                        <li><a href="#" data-translate="training_opportunities">Training Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="connect">Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> <span data-translate="facebook">Facebook</span></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> <span data-translate="twitter">Twitter</span></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> <span data-translate="instagram">Instagram</span></a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> <span data-translate="youtube">YouTube</span></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i> <span data-translate="linkedin">LinkedIn</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-translate="copyright">&copy; 2023 Dhofar Mental Wellness Initiative. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#" data-translate="privacy_policy">Privacy Policy</a>
+                <a href="#" data-translate="terms">Terms of Service</a>
+                <a href="#" data-translate="cookie_policy">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        // Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+            document.querySelector('.menu-icon').classList.toggle('active');
+        });
+
+        // Dark/Light Mode Toggle
+        const modeSwitch = document.getElementById('mode-switch');
+        modeSwitch.addEventListener('change', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+
+        // Language Translation Data
+        const translations = {
+            en: {
+                // Navigation
+                "about": "About",
+                "resources": "Resources",
+                "cultural": "Cultural Wellness",
+                "stories": "Success Stories",
+                "stories_subtitle": "Inspiring journeys of growth and healing from our community",
+                "services": "Services",
+                "contact_us": "Contact Us",
+                
+                // Healthcare Guidelines
+                "healthcare_guidelines": "Healthcare Guidelines",
+                "guidelines_categories": "Guidelines Categories",
+                "general_guidelines": "General Guidelines",
+                "diagnostic_protocols": "Diagnostic Protocols",
+                "treatment_approaches": "Treatment Approaches",
+                "emergency_procedures": "Emergency Procedures",
+                "cultural_considerations": "Cultural Considerations",
+                
+                "resources_download": "Resources Download",
+                "complete_guidelines": "Guideline for Management of Mental Disorders in Primary Health Care 2020",
+                "presentation_materials": "STANDING OPERATING PROCEDURES (SOP) and Checklist for Mental Health Services 2021",
+                "quick_reference": "NPO in Mental Health",
+                
+                "guidelines_intro_title": "Mental Health Care Guidelines for Practitioners",
+                "guidelines_intro_text": "These official guidelines are designed to provide comprehensive support for mental health practitioners in the Dhofar region. Developed by leading experts and aligned with international standards, these guidelines are culturally adapted for the Omani context.",
+                
+                "patient_centered_care": "Patient-Centered Care",
+                "patient_centered_text": "Practitioners should prioritize patient-centered approaches that respect individual needs, preferences, and cultural backgrounds. All interventions should be designed with the patient's active participation in the care process.",
+                "patient_centered_1": "Involve patients in treatment planning and decision-making",
+                "patient_centered_2": "Respect patients' autonomy and preferences",
+                "patient_centered_3": "Consider family dynamics within cultural context",
+                
+                "confidentiality": "Confidentiality and Privacy",
+                "confidentiality_text": "Maintaining patient confidentiality is essential to building trust and ensuring ethical practice. Practitioners must adhere to strict privacy guidelines while balancing cultural expectations and safety concerns.",
+                "confidentiality_1": "Secure storage of patient information",
+                "confidentiality_2": "Clear communication about confidentiality limits",
+                "confidentiality_3": "Culturally sensitive approach to family involvement",
+                
+                "diagnostic_intro": "Accurate diagnosis forms the foundation of effective mental health care. These protocols provide culturally-adapted screening and assessment approaches.",
+                "condition": "Condition",
+                "recommended_tools": "Recommended Tools",
+                "cultural_adaptations": "Cultural Adaptations",
+                "depression": "Depression",
+                "depression_adaptations": "Consider somatic expressions of distress common in Omani culture",
+                "anxiety": "Anxiety Disorders",
+                "anxiety_adaptations": "Address religious and cultural expressions of anxiety",
+                "trauma": "Trauma-Related Disorders",
+                "trauma_adaptations": "Consider collective trauma experiences and community resilience factors",
+                
+                "implementation_support": "Implementation Support",
+                "implementation_text": "Need assistance implementing these guidelines? Our team offers training, consultation, and ongoing support for mental health practitioners in the Dhofar region.",
+                "request_training": "Request Training",
+                "schedule_consultation": "Schedule Consultation",
+                
+                // Footer
+                "footer_tagline": "Promoting mental health awareness and support in Dhofar, Oman",
+                "quick_links": "Quick Links",
+                "about_us": "About Us",
+                "cultural_practices": "Cultural Practices", 
+                "services_map": "Services Map",
+                "crisis_helpline": "Crisis Helpline",
+                "mental_health_articles": "Mental Health Articles",
+                "wellness_programs": "Wellness Programs",
+                "support_groups": "Support Groups",
+                "training_opportunities": "Training Opportunities",
+                "connect": "Connect",
+                "facebook": "Facebook",
+                "twitter": "Twitter",
+                "instagram": "Instagram",
+                "youtube": "YouTube",
+                "linkedin": "LinkedIn",
+                "copyright": "&copy; 2023 Dhofar Mental Wellness Initiative. All Rights Reserved.",
+                "privacy_policy": "Privacy Policy",
+                "terms": "Terms of Service",
+                "cookie_policy": "Cookie Policy"
+            },
+            ar: {
+                // Navigation
+                "about": "حول المبادرة",
+                "resources": "الموارد",
+                "cultural": "الممارسات الثقافية",
+                "stories": "قصص النجاح",
+                "stories_subtitle": "قصص ملهمة للنمو والشفاء من مجتمعنا",
+                "services": "الخدمات",
+                "contact_us": "اتصل بنا",
+                
+                // Healthcare Guidelines
+                "healthcare_guidelines": "إرشادات الرعاية الصحية",
+                "guidelines_categories": "فئات الإرشادات",
+                "general_guidelines": "إرشادات عامة",
+                "diagnostic_protocols": "بروتوكولات التشخيص",
+                "treatment_approaches": "طرق العلاج",
+                "emergency_procedures": "إجراءات الطوارئ",
+                "cultural_considerations": "اعتبارات ثقافية",
+                
+                "resources_download": "تحميل الموارد",
+                "complete_guidelines": "دليل إدارة الاضطرابات النفسية في الرعاية الصحية الأولية 2020",
+                "presentation_materials": "إجراءات التشغيل الموحدة وقائمة التحقق لخدمات الصحة النفسية 2021",
+                "quick_reference": "المنظمات غير الربحية في الصحة النفسية",
+                
+                "guidelines_intro_title": "إرشادات الرعاية الصحية النفسية للممارسين",
+                "guidelines_intro_text": "تم تصميم هذه الإرشادات الرسمية لتوفير الدعم الشامل للعاملين في مجال الصحة النفسية في منطقة ظفار. تم تطويرها من قبل خبراء بارزين وبما يتماشى مع المعايير الدولية، وهي مكيفة ثقافياً للسياق العماني.",
+                
+                "patient_centered_care": "الرعاية المتمحورة حول المريض",
+                "patient_centered_text": "يجب على الممارسين إعطاء الأولوية للنهج المتمركزة حول المريض التي تحترم الاحتياجات والتفضيلات والخلفيات الثقافية الفردية. يجب تصميم جميع التدخلات بمشاركة المريض النشطة في عملية الرعاية.",
+                "patient_centered_1": "إشراك المرضى في تخطيط العلاج وصنع القرار",
+                "patient_centered_2": "احترام استقلالية المرضى وتفضيلاتهم",
+                "patient_centered_3": "مراعاة ديناميكيات الأسرة ضمن السياق الثقافي",
+                
+                "confidentiality": "السرية والخصوصية",
+                "confidentiality_text": "الحفاظ على سرية المريض أمر ضروري لبناء الثقة وضمان الممارسة الأخلاقية. يجب على الممارسين الالتزام بإرشادات صارمة للخصوصية مع تحقيق التوازن بين التوقعات الثقافية ومخاوف السلامة.",
+                "confidentiality_1": "التخزين الآمن لمعلومات المريض",
+                "confidentiality_2": "التواصل بشكل واضح حول حدود السرية",
+                "confidentiality_3": "منهج مراعٍ للثقافة في إشراك الأسرة",
+                
+                "diagnostic_intro": "يشكل التشخيص الدقيق أساس رعاية الصحة النفسية الفعالة. توفر هذه البروتوكولات أساليب فحص وتقييم مكيفة ثقافياً.",
+                "condition": "الحالة",
+                "recommended_tools": "الأدوات الموصى بها",
+                "cultural_adaptations": "التكيفات الثقافية",
+                "depression": "الاكتئاب",
+                "depression_adaptations": "مراعاة التعبيرات الجسدية عن الضيق الشائعة في الثقافة العمانية",
+                "anxiety": "اضطرابات القلق",
+                "anxiety_adaptations": "معالجة التعبيرات الدينية والثقافية للقلق",
+                "trauma": "اضطرابات متعلقة بالصدمات",
+                "trauma_adaptations": "مراعاة تجارب الصدمة الجماعية وعوامل المرونة المجتمعية",
+                
+                "implementation_support": "دعم التنفيذ",
+                "implementation_text": "هل تحتاج إلى مساعدة في تنفيذ هذه الإرشادات؟ يقدم فريقنا التدريب والاستشارات والدعم المستمر للعاملين في مجال الصحة النفسية في منطقة ظفار.",
+                "request_training": "طلب تدريب",
+                "schedule_consultation": "جدولة استشارة",
+                
+                // Footer
+                "footer_tagline": "تعزيز الوعي بالصحة النفسية والدعم في ظفار، عمان",
+                "quick_links": "روابط سريعة",
+                "about_us": "من نحن",
+                "cultural_practices": "الممارسات الثقافية",
+                "services_map": "خريطة الخدمات",
+                "crisis_helpline": "خط المساعدة للأزمات",
+                "mental_health_articles": "مقالات الصحة النفسية",
+                "wellness_programs": "برامج العافية",
+                "support_groups": "مجموعات الدعم",
+                "training_opportunities": "فرص التدريب",
+                "connect": "تواصل معنا",
+                "facebook": "فيسبوك",
+                "twitter": "تويتر",
+                "instagram": "انستغرام",
+                "youtube": "يوتيوب",
+                "linkedin": "لينكد إن",
+                "copyright": "© 2023 مبادرة ظفار للصحة النفسية. جميع الحقوق محفوظة.",
+                "privacy_policy": "سياسة الخصوصية",
+                "terms": "شروط الخدمة",
+                "cookie_policy": "سياسة ملفات تعريف الارتباط"
+            }
+        };
+
+        // Function to change language
+        function changeLanguage(language) {
+            document.documentElement.setAttribute('lang', language);
+            document.body.setAttribute('data-language', language);
+            
+            // Get all elements with data-translate attribute
+            const elements = document.querySelectorAll('[data-translate]');
+            
+            // Change direction for Arabic
+            if (language === 'ar') {
+                document.body.setAttribute('dir', 'rtl');
+                document.body.classList.add('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'العربية';
+            } else {
+                document.body.setAttribute('dir', 'ltr');
+                document.body.classList.remove('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'English';
+            }
+            
+            // Update translate attributes
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[language][key]) {
+                    element.textContent = translations[language][key];
+                }
+            });
+            
+            // Store the selected language in localStorage
+            localStorage.setItem('selectedLanguage', language);
+        }
+        
+        // Language Switcher
+        const langToggle = document.getElementById('lang-toggle');
+        const langSwitch = document.querySelector('.lang-switch');
+        
+        langToggle.addEventListener('click', function(e) {
+            e.stopPropagation();
+            langSwitch.classList.toggle('active');
+        });
+        
+        // Initialize translations when the DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if there's a saved language preference
+            const savedLanguage = localStorage.getItem('selectedLanguage');
+            if (savedLanguage) {
+                // Update active class on language options
+                document.querySelectorAll('.lang-option').forEach(opt => {
+                    if (opt.getAttribute('data-lang') === savedLanguage) {
+                        opt.classList.add('active');
+                        document.querySelector('#lang-toggle span').textContent = 
+                            savedLanguage === 'en' ? 'English' : 'العربية';
+                    } else {
+                        opt.classList.remove('active');
+                    }
+                });
+                
+                // Apply the saved language
+                changeLanguage(savedLanguage);
+            }
+        });
+        
+        // Add event listeners to language options
+        const langOptions = document.querySelectorAll('.lang-option');
+        langOptions.forEach(option => {
+            option.addEventListener('click', function(e) {
+                e.preventDefault();
+                const language = this.getAttribute('data-lang');
+                
+                // Remove active class from all options
+                langOptions.forEach(opt => opt.classList.remove('active'));
+                
+                // Add active class to selected option
+                this.classList.add('active');
+                
+                // Update button text
+                document.querySelector('#lang-toggle span').textContent = 
+                    language === 'en' ? 'English' : 'العربية';
+                
+                // Close dropdown
+                langSwitch.classList.remove('active');
+                
+                // Apply language change
+                changeLanguage(language);
+            });
+        });
+        
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!langSwitch.contains(e.target)) {
+                langSwitch.classList.remove('active');
+            }
+        });
+
+        // Sidebar navigation
+        const sidebarLinks = document.querySelectorAll('.category-list a');
+        sidebarLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Don't prevent default for external links
+                if (this.getAttribute('href').startsWith('http')) {
+                    // Just update the active class but let the link open
+                    sidebarLinks.forEach(l => l.parentElement.classList.remove('active'));
+                    this.parentElement.classList.add('active');
+                    return;
+                }
+                
+                // For internal anchor links
+                e.preventDefault();
+                
+                // Remove active class from all links
+                sidebarLinks.forEach(l => l.parentElement.classList.remove('active'));
+                
+                // Add active class to clicked link
+                this.parentElement.classList.add('active');
+                
+                // Scroll to section
+                const targetId = this.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

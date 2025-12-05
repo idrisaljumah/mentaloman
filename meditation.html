@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meditation & Relaxation - Dhofar Mental Wellness Initiative</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/guidelines.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .videos-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .video-card {
+            background-color: white;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid var(--neutral);
+        }
+        
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-light);
+        }
+        
+        .video-embed {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+        }
+        
+        .video-embed iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .video-content {
+            padding: 1.5rem;
+        }
+        
+        .video-content h3 {
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+        }
+        
+        .video-content p {
+            color: var(--text-color);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .video-info {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            font-size: 0.85rem;
+            color: var(--color-neutral-dark);
+        }
+        
+        .video-info i {
+            color: var(--primary-color);
+        }
+        
+        .meditation-intro {
+            margin-bottom: 3rem;
+        }
+        
+        .meditation-intro h2 {
+            color: var(--primary-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .meditation-intro p {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .benefit-item {
+            background-color: var(--neutral-light);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .benefit-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--primary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            color: white;
+            font-size: 1.2rem;
+        }
+        
+        .benefit-item h3 {
+            margin-bottom: 0.5rem;
+            color: var(--text-color);
+        }
+        
+        /* Dark mode styles */
+        body.dark-mode .video-card {
+            background-color: var(--dark-surface);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        body.dark-mode .benefit-item {
+            background-color: var(--dark-surface);
+        }
+        
+        /* RTL Support */
+        body.rtl .video-info {
+            flex-direction: row-reverse;
+        }
+    </style>
+</head>
+<body class="light-mode">
+    <div class="overlay-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <h1>Dhofar<span>Wellness</span></h1>
+        </div>
+        <nav class="main-nav">
+            <div class="menu-icon" id="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#resources">Resources</a></li>
+                <li><a href="index.html#cultural">Cultural Wellness</a></li>
+                <li><a href="index.html#stories">Success Stories</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#contact" class="btn-primary">Contact Us</a></li>
+                <li class="mode-toggle-container">
+                    <div class="mode-toggle">
+                        <i class="fa-solid fa-sun"></i>
+                        <label class="switch">
+                            <input type="checkbox" id="mode-switch">
+                            <span class="slider round"></span>
+                        </label>
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                </li>
+                <li class="lang-switch">
+                    <button class="lang-btn" id="lang-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span>English</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <a href="#" class="lang-option active" data-lang="en">English</a>
+                        <a href="#" class="lang-option" data-lang="ar">العربية</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="subpage-header">
+        <div class="container">
+            <h1 class="subpage-title" data-translate="meditation_relaxation">Meditation & Relaxation</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> 
+                <a href="index.html#resources">Resources</a> <i class="fas fa-chevron-right"></i>
+                <span data-translate="meditation_relaxation">Meditation & Relaxation</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="guidelines-content">
+        <div class="container">
+            <div class="meditation-intro">
+                <h2 data-translate="meditation_intro_title">Guided Meditation for Mental Well-being</h2>
+                <p data-translate="meditation_intro_text">Meditation and relaxation techniques can help reduce stress, anxiety, and improve overall mental well-being. The following guided meditation videos provide simple, effective practices that can be incorporated into your daily routine. Each video offers a different approach to mindfulness and relaxation.</p>
+                
+                <div class="benefits-list">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 data-translate="benefit_stress">Stress Reduction</h3>
+                        <p data-translate="benefit_stress_desc">Helps lower stress hormone levels and creates a sense of calm.</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 data-translate="benefit_anxiety">Anxiety Management</h3>
+                        <p data-translate="benefit_anxiety_desc">Provides techniques to manage anxiety and worry through mindful awareness.</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-bed"></i>
+                        </div>
+                        <h3 data-translate="benefit_sleep">Improved Sleep</h3>
+                        <p data-translate="benefit_sleep_desc">Helps quiet the mind and prepare the body for restful sleep.</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <h3 data-translate="benefit_mood">Enhanced Mood</h3>
+                        <p data-translate="benefit_mood_desc">Regular practice can help improve overall emotional well-being.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="videos-container">
+                <div class="video-card">
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/tF1xYcMj0Tk" title="Calming Meditation Practice" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-content">
+                        <h3 data-translate="video1_title">Calming Meditation Practice</h3>
+                        <p data-translate="video1_desc">A guided meditation focusing on breath awareness and relaxation. This practice helps calm the nervous system and reduce stress and anxiety.</p>
+                        <div class="video-info">
+                            <i class="fas fa-clock"></i>
+                            <span data-translate="video1_duration">Duration: 15 minutes</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/EbMWfKS0W6Q" title="Mindfulness for Anxiety" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-content">
+                        <h3 data-translate="video2_title">Mindfulness for Anxiety</h3>
+                        <p data-translate="video2_desc">Learn mindfulness techniques specifically designed to help manage anxiety. This practice focuses on grounding and present-moment awareness.</p>
+                        <div class="video-info">
+                            <i class="fas fa-clock"></i>
+                            <span data-translate="video2_duration">Duration: 20 minutes</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-embed">
+                        <iframe src="https://www.youtube.com/embed/vTIxOw2XMe8" title="Evening Relaxation Session" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-content">
+                        <h3 data-translate="video3_title">Evening Relaxation Session</h3>
+                        <p data-translate="video3_desc">This gentle relaxation practice is perfect for evening wind-down. It helps prepare your mind and body for restful sleep and relaxation.</p>
+                        <div class="video-info">
+                            <i class="fas fa-clock"></i>
+                            <span data-translate="video3_duration">Duration: 30 minutes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="guidelines-call-to-action">
+                <h3 data-translate="practice_tips">Practice Tips</h3>
+                <p data-translate="practice_tips_text">For the best results, practice meditation regularly in a quiet, comfortable space. Start with just a few minutes each day and gradually increase your practice time. Remember that meditation is a skill that improves with consistency.</p>
+                <div class="cta-buttons">
+                    <a href="index.html#resources" class="btn-primary" data-translate="explore_more">Explore More Resources</a>
+                    <a href="index.html#contact" class="btn-secondary" data-translate="contact_us">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Dhofar<span>Wellness</span></h2>
+                <p data-translate="footer_tagline">Promoting mental health awareness and support in Dhofar, Oman</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h3 data-translate="quick_links">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#about" data-translate="about_us">About Us</a></li>
+                        <li><a href="index.html#resources" data-translate="resources">Resources</a></li>
+                        <li><a href="index.html#cultural" data-translate="cultural_practices">Cultural Practices</a></li>
+                        <li><a href="index.html#stories" data-translate="stories">Success Stories</a></li>
+                        <li><a href="index.html#services" data-translate="services_map">Services Map</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="resources">Resources</h3>
+                    <ul>
+                        <li><a href="#" data-translate="crisis_helpline">Crisis Helpline</a></li>
+                        <li><a href="#" data-translate="mental_health_articles">Mental Health Articles</a></li>
+                        <li><a href="#" data-translate="wellness_programs">Wellness Programs</a></li>
+                        <li><a href="#" data-translate="support_groups">Support Groups</a></li>
+                        <li><a href="#" data-translate="training_opportunities">Training Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="connect">Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> <span data-translate="facebook">Facebook</span></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> <span data-translate="twitter">Twitter</span></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> <span data-translate="instagram">Instagram</span></a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> <span data-translate="youtube">YouTube</span></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i> <span data-translate="linkedin">LinkedIn</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-translate="copyright">&copy; 2023 Dhofar Mental Wellness Initiative. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#" data-translate="privacy_policy">Privacy Policy</a>
+                <a href="#" data-translate="terms">Terms of Service</a>
+                <a href="#" data-translate="cookie_policy">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        // Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+            document.querySelector('.menu-icon').classList.toggle('active');
+        });
+
+        // Dark/Light Mode Toggle
+        const modeSwitch = document.getElementById('mode-switch');
+        modeSwitch.addEventListener('change', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+
+        // Language Translation Data
+        const translations = {
+            en: {
+                // Navigation
+                "meditation_relaxation": "Meditation & Relaxation",
+                "meditation_intro_title": "Guided Meditation for Mental Well-being",
+                "meditation_intro_text": "Meditation and relaxation techniques can help reduce stress, anxiety, and improve overall mental well-being. The following guided meditation videos provide simple, effective practices that can be incorporated into your daily routine. Each video offers a different approach to mindfulness and relaxation.",
+                
+                // Benefits
+                "benefit_stress": "Stress Reduction",
+                "benefit_stress_desc": "Helps lower stress hormone levels and creates a sense of calm.",
+                "benefit_anxiety": "Anxiety Management",
+                "benefit_anxiety_desc": "Provides techniques to manage anxiety and worry through mindful awareness.",
+                "benefit_sleep": "Improved Sleep",
+                "benefit_sleep_desc": "Helps quiet the mind and prepare the body for restful sleep.",
+                "benefit_mood": "Enhanced Mood",
+                "benefit_mood_desc": "Regular practice can help improve overall emotional well-being.",
+                
+                // Video details
+                "video1_title": "Calming Meditation Practice",
+                "video1_desc": "A guided meditation focusing on breath awareness and relaxation. This practice helps calm the nervous system and reduce stress and anxiety.",
+                "video1_duration": "Duration: 15 minutes",
+                
+                "video2_title": "Mindfulness for Anxiety",
+                "video2_desc": "Learn mindfulness techniques specifically designed to help manage anxiety. This practice focuses on grounding and present-moment awareness.",
+                "video2_duration": "Duration: 20 minutes",
+                
+                "video3_title": "Evening Relaxation Session",
+                "video3_desc": "This gentle relaxation practice is perfect for evening wind-down. It helps prepare your mind and body for restful sleep and relaxation.",
+                "video3_duration": "Duration: 30 minutes",
+                
+                // Call to Action
+                "practice_tips": "Practice Tips",
+                "practice_tips_text": "For the best results, practice meditation regularly in a quiet, comfortable space. Start with just a few minutes each day and gradually increase your practice time. Remember that meditation is a skill that improves with consistency.",
+                "explore_more": "Explore More Resources",
+                "contact_us": "Contact Us"
+            },
+            ar: {
+                // Navigation
+                "meditation_relaxation": "التأمل والاسترخاء",
+                "meditation_intro_title": "تأمل موجه للصحة النفسية",
+                "meditation_intro_text": "يمكن أن تساعد تقنيات التأمل والاسترخاء في تقليل التوتر والقلق وتحسين الصحة النفسية بشكل عام. توفر مقاطع الفيديو التالية للتأمل الموجه ممارسات بسيطة وفعالة يمكن دمجها في روتينك اليومي. يقدم كل فيديو نهجًا مختلفًا لليقظة الذهنية والاسترخاء.",
+                
+                // Benefits
+                "benefit_stress": "تقليل التوتر",
+                "benefit_stress_desc": "يساعد على خفض مستويات هرمون التوتر ويخلق شعوراً بالهدوء.",
+                "benefit_anxiety": "إدارة القلق",
+                "benefit_anxiety_desc": "توفر تقنيات لإدارة القلق والقلق من خلال الوعي الذهني.",
+                "benefit_sleep": "تحسين النوم",
+                "benefit_sleep_desc": "يساعد على تهدئة العقل وتهيئة الجسم للنوم المريح.",
+                "benefit_mood": "تعزيز المزاج",
+                "benefit_mood_desc": "الممارسة المنتظمة يمكن أن تساعد في تحسين الصحة العاطفية بشكل عام.",
+                
+                // Video details
+                "video1_title": "ممارسة التأمل المهدئة",
+                "video1_desc": "تأمل موجه يركز على الوعي بالتنفس والاسترخاء. تساعد هذه الممارسة على تهدئة الجهاز العصبي وتقليل التوتر والقلق.",
+                "video1_duration": "المدة: 15 دقيقة",
+                
+                "video2_title": "اليقظة الذهنية للقلق",
+                "video2_desc": "تعلم تقنيات اليقظة الذهنية المصممة خصيصًا للمساعدة في إدارة القلق. تركز هذه الممارسة على التأريض والوعي باللحظة الحالية.",
+                "video2_duration": "المدة: 20 دقيقة",
+                
+                "video3_title": "جلسة استرخاء مسائية",
+                "video3_desc": "هذه الممارسة اللطيفة للاسترخاء مثالية للتهدئة المسائية. تساعد على تهيئة عقلك وجسمك للنوم والاسترخاء المريح.",
+                "video3_duration": "المدة: 30 دقيقة",
+                
+                // Call to Action
+                "practice_tips": "نصائح الممارسة",
+                "practice_tips_text": "للحصول على أفضل النتائج، مارس التأمل بانتظام في مكان هادئ ومريح. ابدأ ببضع دقائق فقط كل يوم وقم بزيادة وقت الممارسة تدريجيًا. تذكر أن التأمل مهارة تتحسن مع الاستمرارية.",
+                "explore_more": "استكشاف المزيد من الموارد",
+                "contact_us": "اتصل بنا"
+            }
+        };
+
+        // Function to change language
+        function changeLanguage(language) {
+            document.documentElement.setAttribute('lang', language);
+            document.body.setAttribute('data-language', language);
+            
+            // Get all elements with data-translate attribute
+            const elements = document.querySelectorAll('[data-translate]');
+            
+            // Change direction for Arabic
+            if (language === 'ar') {
+                document.body.setAttribute('dir', 'rtl');
+                document.body.classList.add('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'العربية';
+            } else {
+                document.body.setAttribute('dir', 'ltr');
+                document.body.classList.remove('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'English';
+            }
+            
+            // Update translate attributes
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[language][key]) {
+                    element.textContent = translations[language][key];
+                }
+            });
+            
+            // Store the selected language in localStorage
+            localStorage.setItem('selectedLanguage', language);
+        }
+        
+        // Language Switcher
+        const langToggle = document.getElementById('lang-toggle');
+        const langSwitch = document.querySelector('.lang-switch');
+        
+        langToggle.addEventListener('click', function(e) {
+            e.stopPropagation();
+            langSwitch.classList.toggle('active');
+        });
+        
+        // Initialize translations when the DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if there's a saved language preference
+            const savedLanguage = localStorage.getItem('selectedLanguage');
+            if (savedLanguage) {
+                // Update active class on language options
+                document.querySelectorAll('.lang-option').forEach(opt => {
+                    if (opt.getAttribute('data-lang') === savedLanguage) {
+                        opt.classList.add('active');
+                        document.querySelector('#lang-toggle span').textContent = 
+                            savedLanguage === 'en' ? 'English' : 'العربية';
+                    } else {
+                        opt.classList.remove('active');
+                    }
+                });
+                
+                // Apply the saved language
+                changeLanguage(savedLanguage);
+            }
+        });
+        
+        // Add event listeners to language options
+        const langOptions = document.querySelectorAll('.lang-option');
+        langOptions.forEach(option => {
+            option.addEventListener('click', function(e) {
+                e.preventDefault();
+                const language = this.getAttribute('data-lang');
+                
+                // Remove active class from all options
+                langOptions.forEach(opt => opt.classList.remove('active'));
+                
+                // Add active class to selected option
+                this.classList.add('active');
+                
+                // Update button text
+                document.querySelector('#lang-toggle span').textContent = 
+                    language === 'en' ? 'English' : 'العربية';
+                
+                // Close dropdown
+                langSwitch.classList.remove('active');
+                
+                // Apply language change
+                changeLanguage(language);
+            });
+        });
+        
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!langSwitch.contains(e.target)) {
+                langSwitch.classList.remove('active');
+            }
+        });
+
+        // Scroll animations
+        ScrollReveal().reveal('.video-card', { 
+            distance: '30px',
+            origin: 'bottom',
+            interval: 200,
+            duration: 800
+        });
+
+        ScrollReveal().reveal('.benefit-item', { 
+            distance: '20px',
+            origin: 'bottom',
+            interval: 150,
+            duration: 600
+        });
+    </script>
+</body>
+</html>

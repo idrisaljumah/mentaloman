@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Materials - Dhofar Mental Wellness Initiative</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .training-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .training-content h1 {
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+        }
+        .training-content h2 {
+            margin: 30px 0 15px;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+        }
+        .training-content p {
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        .training-materials {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .material-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .material-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        .material-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            font-size: 1.3rem;
+        }
+        .material-body {
+            padding: 20px;
+        }
+        .material-desc {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        .access-btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .access-btn:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        .access-btn:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .access-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: -1;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.5s ease;
+        }
+        .access-btn:hover::before {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+        .access-btn i {
+            margin-right: 8px;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        .back-btn:hover {
+            background-color: var(--secondary-color);
+            color: #fff;
+        }
+        .material-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        body.dark-mode .material-card {
+            background-color: #2a2a2a;
+        }
+        body.dark-mode .material-desc {
+            color: #ccc;
+        }
+    </style>
+</head>
+<body class="light-mode">
+    <div class="overlay-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <h1>Dhofar<span>Wellness</span></h1>
+        </div>
+        <nav class="main-nav">
+            <div class="menu-icon" id="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#resources">Resources</a></li>
+                <li><a href="index.html#cultural">Cultural Wellness</a></li>
+                <li><a href="index.html#stories">Success Stories</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#contact" class="btn-primary">Contact Us</a></li>
+                <li class="mode-toggle-container">
+                    <div class="mode-toggle">
+                        <i class="fa-solid fa-sun"></i>
+                        <label class="switch">
+                            <input type="checkbox" id="mode-switch">
+                            <span class="slider round"></span>
+                        </label>
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="training-content">
+        <h1>Mental Health Training Materials</h1>
+        <p>Welcome to our comprehensive collection of mental health training materials tailored for professionals, community supporters, and individuals interested in mental health education in Oman. These resources have been carefully selected and developed to enhance understanding and skills in mental health support within the context of Omani culture.</p>
+        
+        <h2>Available Training Resources</h2>
+        <p>Below you'll find our mental health training materials. Click on the access link to view or download the resource.</p>
+        
+        <div class="training-materials">
+            <div class="material-card">
+                <div class="material-header">
+                    Professional Development Guide
+                </div>
+                <div class="material-body">
+                    <div class="material-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <p class="material-desc">Comprehensive training for mental health professionals working in Oman. Includes cultural considerations, best practices, and intervention techniques.</p>
+                    <a href="https://drive.google.com/file/d/1yeH0Q0s_hCUqoWCFJDdmLOZspeaX9H0k/view?usp=sharing" target="_blank" rel="noopener" class="access-btn" style="background-color: var(--color-primary); display: flex; justify-content: center; align-items: center;">
+                        <i class="fas fa-external-link-alt"></i> <span style="text-shadow: 0px 0px 1px rgba(255,255,255,0.5);">Access Training</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="material-card">
+                <div class="material-header">
+                    Community Support Training
+                </div>
+                <div class="material-body">
+                    <div class="material-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <p class="material-desc">Professionals can use this resource to train and empower non-specialists, extend the reach of mental health initiatives, and build more resilient, mentally healthy communities through sustainable community engagement.</p>
+                    <a href="https://drive.google.com/file/d/11pE22mypJZ4rKaxkZJVK4gl318pAKb7S/view?usp=sharing" target="_blank" rel="noopener" class="access-btn" style="background-color: var(--color-primary); display: flex; justify-content: center; align-items: center;">
+                        <i class="fas fa-external-link-alt"></i> <span style="text-shadow: 0px 0px 1px rgba(255,255,255,0.5);">Access Training</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="material-card">
+                <div class="material-header">
+                    Mental Health First Aid
+                </div>
+                <div class="material-body">
+                    <div class="material-icon">
+                        <i class="fas fa-first-aid"></i>
+                    </div>
+                    <p class="material-desc">Basic training on how to provide initial help to people experiencing mental health problems or crises until appropriate professional help is received.</p>
+                    <a href="#" class="access-btn" onclick="alert('This resource is currently being updated. Please check back soon.')" style="background-color: var(--color-primary); display: flex; justify-content: center; align-items: center;">
+                        <i class="fas fa-clock"></i> <span style="text-shadow: 0px 0px 1px rgba(255,255,255,0.5);">Coming Soon</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="material-card">
+                <div class="material-header">
+                    Cultural Competency Training
+                </div>
+                <div class="material-body">
+                    <div class="material-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <p class="material-desc">Special focus on delivering culturally appropriate mental health support in the Omani context, addressing local customs and practices.</p>
+                    <a href="#" class="access-btn" onclick="alert('This resource is currently being updated. Please check back soon.')" style="background-color: var(--color-primary); display: flex; justify-content: center; align-items: center;">
+                        <i class="fas fa-clock"></i> <span style="text-shadow: 0px 0px 1px rgba(255,255,255,0.5);">Coming Soon</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <h2>How to Use These Materials</h2>
+        <p>These training resources are designed to be comprehensive and practical. We recommend:</p>
+        <ul>
+            <li>Allocating dedicated time to go through the training materials completely</li>
+            <li>Taking notes on important concepts and techniques</li>
+            <li>Practicing the skills learned with colleagues or in a supervised setting</li>
+            <li>Revisiting the materials regularly to reinforce your learning</li>
+            <li>Reaching out to us with any questions or for additional support</li>
+        </ul>
+        
+        <p>If you are an organization interested in arranging group training sessions or custom training materials, please <a href="index.html#contact">contact us</a> for more information.</p>
+        
+        <a href="index.html#resources" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Resources</a>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Dhofar<span>Wellness</span></h2>
+                <p>Promoting mental health awareness and support in Dhofar, Oman</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#resources">Resources</a></li>
+                        <li><a href="index.html#cultural">Cultural Practices</a></li>
+                        <li><a href="index.html#stories">Success Stories</a></li>
+                        <li><a href="index.html#services">Services Map</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Crisis Helpline</a></li>
+                        <li><a href="#">Mental Health Articles</a></li>
+                        <li><a href="#">Wellness Programs</a></li>
+                        <li><a href="#">Support Groups</a></li>
+                        <li><a href="#">Training Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3>Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> YouTube</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Dhofar Mental Wellness Initiative. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-of-service.html">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        // Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+            document.querySelector('.menu-icon').classList.toggle('active');
+        });
+
+        // Dark/Light Mode Toggle
+        const modeSwitch = document.getElementById('mode-switch');
+        modeSwitch.addEventListener('change', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+
+        // Scroll Reveal Animations
+        ScrollReveal().reveal('.training-content h1, .training-content h2', { 
+            delay: 200,
+            distance: '20px',
+            origin: 'left',
+            duration: 800
+        });
+        
+        ScrollReveal().reveal('.training-content p, .training-content ul', { 
+            delay: 300,
+            distance: '20px',
+            origin: 'bottom',
+            duration: 800
+        });
+        
+        ScrollReveal().reveal('.material-card', { 
+            delay: 200,
+            distance: '30px',
+            origin: 'bottom',
+            interval: 200,
+            duration: 800
+        });
+    </script>
+</body>
+</html>

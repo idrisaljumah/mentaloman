@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Flowcharts - Dhofar Mental Wellness Initiative</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/guidelines.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .flowchart-gallery {
+            margin: 2rem 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .flowchart-item {
+            border: 1px solid var(--color-neutral);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: white;
+        }
+        
+        .flowchart-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .flowchart-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .flowchart-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .flowchart-item:hover .flowchart-image img {
+            transform: scale(1.05);
+        }
+        
+        .flowchart-content {
+            padding: 1.5rem;
+        }
+        
+        .flowchart-content h3 {
+            margin-bottom: 0.5rem;
+            color: var(--color-primary-dark);
+        }
+        
+        .flowchart-actions {
+            margin-top: 1rem;
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .action-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background-color: var(--color-neutral-light);
+            color: var(--color-primary);
+            border-radius: var(--radius-md);
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .action-btn:hover {
+            background-color: var(--color-primary);
+            color: white;
+        }
+        
+        .action-btn.download {
+            background-color: var(--color-primary-light);
+            color: white;
+        }
+        
+        .action-btn.download:hover {
+            background-color: var(--color-primary-dark);
+        }
+        
+        .flowchart-intro {
+            margin-bottom: 2rem;
+        }
+        
+        .flowchart-intro h2 {
+            color: var(--color-primary-dark);
+            margin-bottom: 1rem;
+        }
+        
+        /* Dark mode styles */
+        body.dark-mode .flowchart-item {
+            background-color: var(--dark-surface);
+            border-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        body.dark-mode .action-btn {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        body.dark-mode .action-btn.download {
+            background-color: var(--color-primary);
+        }
+        
+        body.dark-mode .action-btn.download:hover {
+            background-color: var(--color-primary-light);
+        }
+
+        /* Full screen viewer */
+        .viewer-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        
+        .viewer-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .viewer-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+        
+        .viewer-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            display: block;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .close-viewer {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+        
+        .close-viewer:hover {
+            opacity: 1;
+        }
+        
+        .viewer-caption {
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body class="light-mode">
+    <div class="overlay-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <h1>Dhofar<span>Wellness</span></h1>
+        </div>
+        <nav class="main-nav">
+            <div class="menu-icon" id="menu-toggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#resources">Resources</a></li>
+                <li><a href="index.html#cultural">Cultural Wellness</a></li>
+                <li><a href="index.html#stories">Success Stories</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#contact" class="btn-primary">Contact Us</a></li>
+                <li class="mode-toggle-container">
+                    <div class="mode-toggle">
+                        <i class="fa-solid fa-sun"></i>
+                        <label class="switch">
+                            <input type="checkbox" id="mode-switch">
+                            <span class="slider round"></span>
+                        </label>
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                </li>
+                <li class="lang-switch">
+                    <button class="lang-btn" id="lang-toggle">
+                        <i class="fas fa-globe"></i>
+                        <span>English</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="lang-dropdown">
+                        <a href="#" class="lang-option active" data-lang="en">English</a>
+                        <a href="#" class="lang-option" data-lang="ar">العربية</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="subpage-header">
+        <div class="container">
+            <h1 class="subpage-title" data-translate="care_flowcharts">Care Flowcharts</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> 
+                <a href="index.html#resources">Resources</a> <i class="fas fa-chevron-right"></i>
+                <span data-translate="care_flowcharts">Care Flowcharts</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="guidelines-content">
+        <div class="container">
+            <div class="flowchart-intro">
+                <h2 data-translate="flowcharts_title">Mental Health Care Pathways & Decision-Making Flowcharts</h2>
+                <p data-translate="flowcharts_intro">These standardized care pathways and decision-making flowcharts are designed to help mental health practitioners navigate the assessment and treatment of various mental health conditions in the Dhofar context. Each flowchart provides a step-by-step guide for clinical decision-making, incorporating both evidence-based practices and cultural considerations.</p>
+                <p data-translate="flowcharts_usage">Click on a flowchart to view it in full screen. You can also download the PDF version for offline use or printing.</p>
+            </div>
+            
+            <div class="flowchart-gallery">
+                <div class="flowchart-item">
+                    <div class="flowchart-image">
+                        <img src="7u7nhtg4fw_1.png" alt="Depression Care Pathway Flowchart">
+                    </div>
+                    <div class="flowchart-content">
+                        <h3 data-translate="depression_flowchart">Psychopharmacology Pocket Guide for Primary Care</h3>
+                        <p data-translate="depression_flowchart_desc">A practical quick reference for primary care physicians on psychotropic medication selection, dosing, monitoring, and management of side effects in clinical practice.</p>
+                        <div class="flowchart-actions">
+                            <button class="action-btn view-full" data-image="7u7nhtg4fw_1.png" data-title="Psychopharmacology Pocket Guide for Primary Care">
+                                <i class="fas fa-search-plus"></i> <span data-translate="view_full">View Full</span>
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flowchart-item">
+                    <div class="flowchart-image">
+                        <img src="bhnv4ypu0o_1.png" alt="Anxiety Disorders Care Pathway Flowchart">
+                    </div>
+                    <div class="flowchart-content">
+                        <h3 data-translate="anxiety_flowchart">5-Step Approach Flowchart</h3>
+                        <p data-translate="anxiety_flowchart_desc">A structured five-step methodology for systematic mental health assessment in clinical practice, providing clear guidance for primary care providers and mental health professionals.</p>
+                        <div class="flowchart-actions">
+                            <button class="action-btn view-full" data-image="bhnv4ypu0o_1.png" data-title="5-Step Approach Flowchart">
+                                <i class="fas fa-search-plus"></i> <span data-translate="view_full">View Full</span>
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flowchart-item">
+                    <div class="flowchart-image">
+                        <img src="k5hv6t8mei.png" alt="Trauma-Informed Care Flowchart">
+                    </div>
+                    <div class="flowchart-content">
+                        <h3 data-translate="trauma_flowchart">Integration of Mental Health at Primary Care</h3>
+                        <p data-translate="trauma_flowchart_desc">A comprehensive framework for integrating mental health services into primary healthcare settings, with practical implementation strategies and collaborative care models adapted for the Omani healthcare system.</p>
+                        <div class="flowchart-actions">
+                            <button class="action-btn view-full" data-image="k5hv6t8mei.png" data-title="Integration of Mental Health at Primary Care">
+                                <i class="fas fa-search-plus"></i> <span data-translate="view_full">View Full</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="guidelines-call-to-action">
+                <h3 data-translate="implementation_support">Implementation Support</h3>
+                <p data-translate="flowcharts_implementation_text">Need assistance implementing these flowcharts into your clinical practice? Our team offers training sessions and consultation to help your organization effectively utilize these care pathways.</p>
+                <div class="cta-buttons">
+                    <a href="index.html#contact" class="btn-primary" data-translate="request_training">Request Training</a>
+                    <a href="index.html#contact" class="btn-secondary" data-translate="schedule_consultation">Schedule Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Full Screen Image Viewer -->
+    <div class="viewer-overlay" id="imageViewer">
+        <div class="viewer-content">
+            <button class="close-viewer" id="closeViewer">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="fullImage" src="" alt="Full size flowchart">
+            <div class="viewer-caption" id="imageCaption"></div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Dhofar<span>Wellness</span></h2>
+                <p data-translate="footer_tagline">Promoting mental health awareness and support in Dhofar, Oman</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h3 data-translate="quick_links">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#about" data-translate="about_us">About Us</a></li>
+                        <li><a href="index.html#resources" data-translate="resources">Resources</a></li>
+                        <li><a href="index.html#cultural" data-translate="cultural_practices">Cultural Practices</a></li>
+                        <li><a href="index.html#stories" data-translate="stories">Success Stories</a></li>
+                        <li><a href="index.html#services" data-translate="services_map">Services Map</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="resources">Resources</h3>
+                    <ul>
+                        <li><a href="#" data-translate="crisis_helpline">Crisis Helpline</a></li>
+                        <li><a href="#" data-translate="mental_health_articles">Mental Health Articles</a></li>
+                        <li><a href="#" data-translate="wellness_programs">Wellness Programs</a></li>
+                        <li><a href="#" data-translate="support_groups">Support Groups</a></li>
+                        <li><a href="#" data-translate="training_opportunities">Training Opportunities</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h3 data-translate="connect">Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> <span data-translate="facebook">Facebook</span></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> <span data-translate="twitter">Twitter</span></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> <span data-translate="instagram">Instagram</span></a></li>
+                        <li><a href="#"><i class="fab fa-youtube"></i> <span data-translate="youtube">YouTube</span></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i> <span data-translate="linkedin">LinkedIn</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-translate="copyright">&copy; 2023 Dhofar Mental Wellness Initiative. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#" data-translate="privacy_policy">Privacy Policy</a>
+                <a href="#" data-translate="terms">Terms of Service</a>
+                <a href="#" data-translate="cookie_policy">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        // Menu Toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+            document.querySelector('.menu-icon').classList.toggle('active');
+        });
+
+        // Dark/Light Mode Toggle
+        const modeSwitch = document.getElementById('mode-switch');
+        modeSwitch.addEventListener('change', () => {
+            document.body.classList.toggle('dark-mode');
+        });
+
+        // Full Screen Image Viewer
+        const viewerOverlay = document.getElementById('imageViewer');
+        const fullImage = document.getElementById('fullImage');
+        const imageCaption = document.getElementById('imageCaption');
+        const closeViewer = document.getElementById('closeViewer');
+        
+        // Open viewer
+        document.querySelectorAll('.view-full').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const imageSrc = this.getAttribute('data-image');
+                const imageTitle = this.getAttribute('data-title');
+                
+                fullImage.src = imageSrc;
+                imageCaption.textContent = imageTitle;
+                viewerOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        
+        // Close viewer
+        closeViewer.addEventListener('click', function() {
+            viewerOverlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Close on overlay click
+        viewerOverlay.addEventListener('click', function(e) {
+            if (e.target === viewerOverlay) {
+                viewerOverlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Language Translation Data
+        const translations = {
+            en: {
+                // Navigation
+                "about": "About",
+                "resources": "Resources",
+                "cultural": "Cultural Wellness",
+                "stories": "Success Stories",
+                "services": "Services",
+                "contact_us": "Contact Us",
+                
+                // Flowcharts
+                "care_flowcharts": "Care Flowcharts",
+                "flowcharts_title": "Mental Health Care Pathways & Decision-Making Flowcharts",
+                "flowcharts_intro": "These standardized care pathways and decision-making flowcharts are designed to help mental health practitioners navigate the assessment and treatment of various mental health conditions in the Dhofar context. Each flowchart provides a step-by-step guide for clinical decision-making, incorporating both evidence-based practices and cultural considerations.",
+                "flowcharts_usage": "Click on a flowchart to view it in full screen. You can also download the PDF version for offline use or printing.",
+                "depression_flowchart": "Psychopharmacology Pocket Guide for Primary Care",
+                "depression_flowchart_desc": "A practical quick reference for primary care physicians on psychotropic medication selection, dosing, monitoring, and management of side effects in clinical practice.",
+                "anxiety_flowchart": "5-Step Approach Flowchart",
+                "anxiety_flowchart_desc": "A structured five-step methodology for systematic mental health assessment in clinical practice, providing clear guidance for primary care providers and mental health professionals.",
+                "view_full": "View Full",
+                "download_pdf": "Download PDF",
+                "trauma_flowchart": "Integration of Mental Health at Primary Care",
+                "ptsd_treatment": "PTSD Treatment Protocol",
+                "trauma_flowchart_desc": "A comprehensive framework for integrating mental health services into primary healthcare settings, with practical implementation strategies and collaborative care models adapted for the Omani healthcare system.",
+                "ptsd_treatment_desc": "Evidence-based protocols for addressing post-traumatic stress disorder with adaptations for cultural expressions of trauma in the Dhofar region.",
+                
+                // Implementation
+                "implementation_support": "Implementation Support",
+                "flowcharts_implementation_text": "Need assistance implementing these flowcharts into your clinical practice? Our team offers training sessions and consultation to help your organization effectively utilize these care pathways.",
+                "request_training": "Request Training",
+                "schedule_consultation": "Schedule Consultation",
+                
+                // Footer
+                "footer_tagline": "Promoting mental health awareness and support in Dhofar, Oman",
+                "quick_links": "Quick Links",
+                "about_us": "About Us",
+                "cultural_practices": "Cultural Practices", 
+                "services_map": "Services Map",
+                "crisis_helpline": "Crisis Helpline",
+                "mental_health_articles": "Mental Health Articles",
+                "wellness_programs": "Wellness Programs",
+                "support_groups": "Support Groups",
+                "training_opportunities": "Training Opportunities",
+                "connect": "Connect",
+                "facebook": "Facebook",
+                "twitter": "Twitter",
+                "instagram": "Instagram",
+                "youtube": "YouTube",
+                "linkedin": "LinkedIn",
+                "copyright": "&copy; 2023 Dhofar Mental Wellness Initiative. All Rights Reserved.",
+                "privacy_policy": "Privacy Policy",
+                "terms": "Terms of Service",
+                "cookie_policy": "Cookie Policy"
+            },
+            ar: {
+                // Navigation
+                "about": "حول المبادرة",
+                "resources": "الموارد",
+                "cultural": "الممارسات الثقافية",
+                "stories": "قصص النجاح",
+                "services": "الخدمات",
+                "contact_us": "اتصل بنا",
+                
+                // Flowcharts
+                "care_flowcharts": "مخططات الرعاية",
+                "trauma_flowchart": "دمج الصحة النفسية في الرعاية الأولية",
+                "ptsd_treatment": "بروتوكول علاج اضطراب ما بعد الصدمة",
+                "flowcharts_title": "مسارات الرعاية الصحية النفسية ومخططات اتخاذ القرار",
+                "flowcharts_intro": "تم تصميم مسارات الرعاية الموحدة ومخططات اتخاذ القرار هذه لمساعدة ممارسي الصحة النفسية على التنقل في تقييم وعلاج حالات الصحة النفسية المختلفة في سياق ظفار. يوفر كل مخطط دليلاً خطوة بخطوة لاتخاذ القرارات السريرية، مع دمج الممارسات المستندة إلى الأدلة والاعتبارات الثقافية.",
+                "flowcharts_usage": "انقر على مخطط لعرضه بملء الشاشة. يمكنك أيضًا تنزيل نسخة PDF للاستخدام دون اتصال أو للطباعة.",
+                "depression_flowchart": "دليل الأدوية النفسية للرعاية الأولية",
+                "depression_flowchart_desc": "مرجع سريع عملي لأطباء الرعاية الأولية حول اختيار الأدوية النفسية والجرعات والمراقبة وإدارة الآثار الجانبية في الممارسة السريرية.",
+                "trauma_flowchart_desc": "إطار شامل لدمج خدمات الصحة النفسية في مراكز الرعاية الصحية الأولية، مع استراتيجيات تنفيذ عملية ونماذج رعاية تعاونية مكيفة للنظام الصحي العماني.",
+                "ptsd_treatment_desc": "بروتوكولات قائمة على الأدلة لمعالجة اضطراب ما بعد الصدمة مع تكييفات للتعبيرات الثقافية للصدمة في منطقة ظفار.",
+                "anxiety_flowchart": "مخطط النهج الخماسي",
+                "anxiety_flowchart_desc": "منهجية منظمة من خمس خطوات للتقييم المنهجي للصحة النفسية في الممارسة السريرية، مع توفير إرشادات واضحة لمقدمي الرعاية الأولية وأخصائيي الصحة النفسية.",
+                "view_full": "عرض كامل",
+                "download_pdf": "تنزيل PDF",
+                
+                // Implementation
+                "implementation_support": "دعم التنفيذ",
+                "flowcharts_implementation_text": "هل تحتاج إلى مساعدة في تنفيذ هذه المخططات في ممارستك السريرية؟ يقدم فريقنا جلسات تدريبية واستشارات لمساعدة مؤسستك على استخدام مسارات الرعاية هذه بشكل فعال.",
+                "request_training": "طلب تدريب",
+                "schedule_consultation": "جدولة استشارة",
+                
+                // Footer
+                "footer_tagline": "تعزيز الوعي بالصحة النفسية والدعم في ظفار، عمان",
+                "quick_links": "روابط سريعة",
+                "about_us": "من نحن",
+                "cultural_practices": "الممارسات الثقافية",
+                "services_map": "خريطة الخدمات",
+                "crisis_helpline": "خط المساعدة للأزمات",
+                "mental_health_articles": "مقالات الصحة النفسية",
+                "wellness_programs": "برامج العافية",
+                "support_groups": "مجموعات الدعم",
+                "training_opportunities": "فرص التدريب",
+                "connect": "تواصل معنا",
+                "facebook": "فيسبوك",
+                "twitter": "تويتر",
+                "instagram": "انستغرام",
+                "youtube": "يوتيوب",
+                "linkedin": "لينكد إن",
+                "copyright": "© 2023 مبادرة ظفار للصحة النفسية. جميع الحقوق محفوظة.",
+                "privacy_policy": "سياسة الخصوصية",
+                "terms": "شروط الخدمة",
+                "cookie_policy": "سياسة ملفات تعريف الارتباط"
+            }
+        };
+
+        // Function to change language
+        function changeLanguage(language) {
+            document.documentElement.setAttribute('lang', language);
+            document.body.setAttribute('data-language', language);
+            
+            // Get all elements with data-translate attribute
+            const elements = document.querySelectorAll('[data-translate]');
+            
+            // Change direction for Arabic
+            if (language === 'ar') {
+                document.body.setAttribute('dir', 'rtl');
+                document.body.classList.add('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'العربية';
+            } else {
+                document.body.setAttribute('dir', 'ltr');
+                document.body.classList.remove('rtl');
+                // Update language toggle text
+                document.querySelector('#lang-toggle span').textContent = 'English';
+            }
+            
+            // Update translate attributes
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[language][key]) {
+                    element.textContent = translations[language][key];
+                }
+            });
+            
+            // Store the selected language in localStorage
+            localStorage.setItem('selectedLanguage', language);
+        }
+        
+        // Language Switcher
+        const langToggle = document.getElementById('lang-toggle');
+        const langSwitch = document.querySelector('.lang-switch');
+        
+        langToggle.addEventListener('click', function(e) {
+            e.stopPropagation();
+            langSwitch.classList.toggle('active');
+        });
+        
+        // Initialize translations when the DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if there's a saved language preference
+            const savedLanguage = localStorage.getItem('selectedLanguage');
+            if (savedLanguage) {
+                // Update active class on language options
+                document.querySelectorAll('.lang-option').forEach(opt => {
+                    if (opt.getAttribute('data-lang') === savedLanguage) {
+                        opt.classList.add('active');
+                        document.querySelector('#lang-toggle span').textContent = 
+                            savedLanguage === 'en' ? 'English' : 'العربية';
+                    } else {
+                        opt.classList.remove('active');
+                    }
+                });
+                
+                // Apply the saved language
+                changeLanguage(savedLanguage);
+            }
+        });
+        
+        // Add event listeners to language options
+        const langOptions = document.querySelectorAll('.lang-option');
+        langOptions.forEach(option => {
+            option.addEventListener('click', function(e) {
+                e.preventDefault();
+                const language = this.getAttribute('data-lang');
+                
+                // Remove active class from all options
+                langOptions.forEach(opt => opt.classList.remove('active'));
+                
+                // Add active class to selected option
+                this.classList.add('active');
+                
+                // Update button text
+                document.querySelector('#lang-toggle span').textContent = 
+                    language === 'en' ? 'English' : 'العربية';
+                
+                // Close dropdown
+                langSwitch.classList.remove('active');
+                
+                // Apply language change
+                changeLanguage(language);
+            });
+        });
+        
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!langSwitch.contains(e.target)) {
+                langSwitch.classList.remove('active');
+            }
+        });
+
+        // Keyboard support for image viewer
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && viewerOverlay.classList.contains('active')) {
+                viewerOverlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+    </script>
+</body>
+</html>
